@@ -484,7 +484,7 @@ var Practice = (function () {
       var d = (ev && ev.detail) || {};
       if (d.origin === 'switch' || keOpening) return; /* 切到另一会话／正在开卷，静默 */
       var name = d.hid === 'zaoke' ? '早课' : (d.hid === 'wanke' ? '晚课' : '功课');
-      var msg = name + '：+' + d.x + ' 修为 · +' + d.l + ' 灵石' +
+      var msg = name + '：+' + d.x + ' 修为' + (d.g ? ' · +' + d.g + ' 功德' : '') +
         (d.full ? '（已完成 ✓）' : '（已打卡，划到底＋停留满 10 分钟可拿满 25）') +
         (d.capped ? '（已达今日上限）' : '') + (d.double ? '（初一十五双倍）' : '');
       try { if (window.toast) window.toast(msg); } catch (e) {}

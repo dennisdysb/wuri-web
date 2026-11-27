@@ -1081,10 +1081,11 @@
       row('points_dim_c', c.completeness) + row('points_dim_r', c.rhythm) +
       row('points_dim_p', c.pitch) + row('points_dim_b', c.breath) + '</div>';
   }
-  /* v602 积分行：本次唱所得修为/灵石（初一十五双倍、触顶提示一并标出） */
+  /* 积分行：本次唱所得修为（初一十五双倍、触顶提示一并标出）；跟唱不给功德 */
   function pointsLineHTML(pts) {
-    if (!pts || (!pts.x && !pts.l)) return '';
-    var s = '+' + pts.x + ' ' + t('points_xiuxing') + ' · +' + pts.l + ' ' + t('points_lingshi');
+    if (!pts || (!pts.x && !pts.g)) return '';
+    var s = '+' + pts.x + ' ' + t('points_xiuxing');
+    if (pts.g) s += ' · +' + pts.g + ' ' + t('points_gongde');
     if (pts.doubled) s += ' · ' + t('points_double_day');
     if (pts.capped) s += ' · ' + t('points_cap_hit');
     return '<div class="karaoke-points-line" id="karaoke-points-line">' + esc(s) + '</div>';
@@ -1110,11 +1111,11 @@
     if (!window.WuriPoints || !res || !res.lines) return null;
     var secs = sectionScores(res);
     var full = secs.filter(function (s) { return s.eligible; });
-    var out = { x: 0, l: 0, parts: [], capped: false, doubled: false };
+    var out = { x: 0, g: 0, parts: [], capped: false, doubled: false };
     function add(r) {
       if (!r) return;
       if (r.awarded) {
-        out.x += r.x; out.l += r.l;
+        out.x += r.x; out.g += r.g || 0;
         out.capped = out.capped || !!r.capped;
         out.doubled = out.doubled || !!r.double;
       }
@@ -1187,16 +1188,6 @@
     var sb = $('karaoke-share-card');
     if (sb) sb.addEventListener('click', function () {
       shareScoreCard(total100);
-      /* v602：分享成绩卡记 5 灵石（每日限 1 次）；已记过则静默无事 */
-      try {
-        if (window.WuriPoints) {
-          var sh = WuriPoints.awardShare();
-          if (sh && sh.awarded) {
-            var pl = $('karaoke-points-line');
-            if (pl) pl.textContent = pl.textContent + ' · +' + sh.l + ' ' + t('points_lingshi');
-          }
-        }
-      } catch (e) {}
     });
     if (boardOk.length) bindBoardSubmit(host, boardOk);
     showCelebration(total100); /* v600：小仙童写真帧特效（约 4s 自消，点按提前消散） */

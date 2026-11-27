@@ -220,7 +220,7 @@ var WuriPro = (function () {
       fetch('https://pay.shengboyu.ca/api/recover', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: v })
+        body: JSON.stringify({ email: v, product: 'wuri' })
       }).then(function (r) { return r.json(); }).then(function () {
         if (msg) { msg.textContent = '已提交：如果这个邮箱购买过，新的激活码马上发到该邮箱，请查收（含垃圾箱）。'; msg.className = 'ok'; }
       }).catch(function () {
