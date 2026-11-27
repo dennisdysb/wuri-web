@@ -842,6 +842,46 @@ var JingWen = (function () {
   }
   window.__wuriInsistPos = insistReaderPos;
 
+  /* 落色/改色后把高亮滚回视野（2026-11-27 用户真机报：点颜色后高亮“消失”、
+     其实是重渲回顶、划线滚出屏外）。轮询找 [data-hl-id]，居中落位，
+     连续两拍命中（±3px）收工，最多 30 拍；元素一直找不到时回落像素锚；
+     用户手动滚动即放手；书已切换立即作废。 */
+  var _hlScrollGen = 0;
+  function insistScrollToHl(sid, hlId, fallbackY, fallbackExp) {
+    var gen = ++_hlScrollGen;
+    var tries = 0, hits = 0, lastY = -1, fellBack = false;
+    var iv = setInterval(function () {
+      tries++;
+      if (gen !== _hlScrollGen) { clearInterval(iv); return; }
+      if (window._jingCurrentId !== sid) { clearInterval(iv); return; }
+      var el = document.querySelector('#jing-content .hl[data-hl-id="' + hlId + '"]');
+      if (!el) {
+        if (tries >= 30) {
+          clearInterval(iv);
+          if (!fellBack && fallbackY != null) { fellBack = true; insistReaderPos(sid, fallbackY, fallbackExp); }
+        }
+        return;
+      }
+      var sec = el.closest('.jing-sec');
+      if (sec) {
+        var body = sec.querySelector('.jing-sec-body');
+        if (body) {
+          if (body.hasAttribute('data-lazy') && window.__wuri_dzFill) { try { window.__wuri_dzFill(+sec.getAttribute('data-sec')); } catch (e) {} }
+          if (body.hidden) body.hidden = false;
+        }
+      }
+      var want = Math.max(80, window.innerHeight * 0.35);
+      var r = el.getBoundingClientRect();
+      if (Math.abs(r.top - want) <= 3) { hits++; if (hits >= 2) { clearInterval(iv); return; } }
+      else hits = 0;
+      var curY = window.scrollY || window.pageYOffset || 0;
+      if (tries > 2 && lastY >= 0 && Math.abs(curY - lastY) > 48) { clearInterval(iv); return; }
+      window.scrollTo(0, curY + r.top - want);
+      lastY = window.scrollY || window.pageYOffset || 0;
+      if (tries >= 30) clearInterval(iv);
+    }, 120);
+  }
+
   /* ---------- 阅读进度/目录抽屉/查字（稳态第一批，2026-10-28） ----------
    * 进度口径：内容字坐标（DZ_STRIP_RE 剥标点空白，与高亮投影/段锚同口径），
    * 按「视口顶线以上已读内容字数 ÷ 全书内容字数」计，与展开/折叠状态无关、
@@ -2175,7 +2215,13 @@ var JingWen = (function () {
       }
       if (autoAll && posExp && d.sections && posExp.length < d.sections.length) posY = 0;
       window._jingAnchorY = null; window._jingAnchorExp = null;
-      if (posHit) insistReaderPos(id, posY, posExp);
+      var _hlScrollId = window._jingHlScrollTo; window._jingHlScrollTo = null;
+      if (_hlScrollId) {
+        /* 落色/改色后：直接把那条高亮滚回视野中央，不走像素锚点——
+           短书全展开会让旧像素锚失效、回顶（2026-11-27 用户真机报：
+           点颜色后高亮“消失”、不知道跑到哪一页了）。 */
+        insistScrollToHl(id, _hlScrollId, posY, posExp);
+      } else if (posHit) insistReaderPos(id, posY, posExp);
       else window.scrollTo(0, 0);
       // 跟读模式开着时重渲染了内容：重建段落映射（懒节书一并填齐）
       if (followMode) {
@@ -5989,7 +6035,8 @@ var JingWen = (function () {
         if (sid) rebuildHlRanges(sid);
         hideHlPop();
         window.getSelection().removeAllRanges();
-        // 重新渲染以显示高亮
+        // 重新渲染以显示高亮；重渲后把这条高亮滚回视野（不走像素锚点）
+        window._jingHlScrollTo = firstNewId || null;
         if (window.JingWen) {
           var evt = new CustomEvent('jing-rerender');
           document.dispatchEvent(evt);
@@ -6037,6 +6084,8 @@ var JingWen = (function () {
         if (rid) {
           updateHighlightColor(rid, newColor);
           rebuildHlRanges(rsid);
+          // 重渲后把这条高亮滚回视野（不走像素锚点）
+          window._jingHlScrollTo = rid;
           var evt2 = new CustomEvent('jing-rerender');
           document.dispatchEvent(evt2);
         }
