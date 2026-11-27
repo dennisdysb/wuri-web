@@ -12,8 +12,8 @@
  *   （≥4 行有音高且 ≥80% 行中位误差 <5 音分、且完成度均值 ≥0.8，疑似
  *   放原唱）时本次打分无效、不计积分；每日修为上限 100 由 points.js 兜底。
  * 数据：content/karaoke/base_text.json（底本，唱词＋注音）＋
- *       content/karaoke/timeline.json（逐句时间轴＋参考音高，147 条）。
- * 音频：audio/karaoke/seg1|2|3.m4a（三段青玄录音）。
+ *       content/karaoke/timeline.json（逐句时间轴＋参考音高，466 条）。
+ * 音频：audio/karaoke/seg1..7.m4a（七段青玄录音）。
  * 旋律引导（v594）：content/karaoke/melody.json（懒加载，缺失不影响播放）提供
  *   参考音高曲线——音高线 strip（30s 窗口＋播放头）可视化保留。
  *   正弦提示音（v594–v596）已于 v597 删除（用户定：效果不好）；只听提示音
@@ -71,12 +71,12 @@
   var MELODY_URL = 'content/karaoke/melody.json';
   var MELODY_FMIN = 110, MELODY_FMAX = 310; /* 音高线显示窗 Hz（对数轴；实测旋律约 116–305 Hz） */
   var MELODY_WIN_BEFORE = 8, MELODY_WIN_AFTER = 22; /* 音高线窗口：当前时刻前 8s＋后 22s */
-  var AUDIO_URL = { seg1: 'audio/karaoke/seg1.m4a', seg2: 'audio/karaoke/seg2.m4a', seg3: 'audio/karaoke/seg3.m4a' };
-  var SEG_ORDER = ['seg1', 'seg2', 'seg3'];
+  var AUDIO_URL = { seg1: 'audio/karaoke/seg1.m4a', seg2: 'audio/karaoke/seg2.m4a', seg3: 'audio/karaoke/seg3.m4a', seg4: 'audio/karaoke/seg4.m4a', seg5: 'audio/karaoke/seg5.m4a', seg6: 'audio/karaoke/seg6.m4a', seg7: 'audio/karaoke/seg7.m4a' };
+  var SEG_ORDER = ['seg1', 'seg2', 'seg3', 'seg4', 'seg5', 'seg6', 'seg7'];
   /* ---------- 网友排名轻量版（v601） ----------
    * 只传分数，不传音频，不登录，自愿参加。段 = timeline.json 的 section
-   * （14 段）；段分 = 该段各行打分得分的平均值（0–100，1 位小数）；
-   * 资格 = 唱满该段每一行。段行数表由 timeline.json 生成（147 行），
+   * （18 段）；段分 = 该段各行打分得分的平均值（0–100，1 位小数）；
+   * 资格 = 唱满该段每一行。段行数表由 timeline.json 生成（466 行），
    * 与服务端 worker.js 的 KARAOKE_SECTION_LINES、D1 校验共用同一份数；
    * 改 timeline.json 时三处须同步改。同一昵称＋同一段只保留最高分
    * （服务端先查后写）。合唱录音的公开传播须青玄道长授权，本版不做
@@ -86,7 +86,8 @@
     chengqing: 4, ju_tianzun: 3, diaogua: 8, xiang_gongyang: 1,
     da_qiqing: 8, xiao_qiqing: 5, jingxin: 8, jingkou: 12,
     jingshen: 8, an_tudi: 16, jing_tiandi: 22, zhu_xiang: 8,
-    jinguang: 26, xuanyun: 18
+    jinguang: 26, xuanyun: 18,
+    qingjing: 137, shengxuan: 86, rangzai: 44, xinyin: 52
   };
   var BOARD_NICK_RE = /^[\u4e00-\u9fa5A-Za-z0-9_\- ]+$/;
   var boardSection = 'chengqing'; /* 排行榜当前查看的段 */
@@ -96,7 +97,12 @@
   var QING_POS = {
     'chengqing|3': [4], 'ju_tianzun|1': [1], 'diaogua|6': [7],
     'xiang_gongyang|0': [5], 'xiao_qiqing|3': [3], 'xiao_qiqing|4': [4, 6],
-    'jingxin|0': [2], 'jingshen|0': [3]
+    'jingxin|0': [2], 'jingshen|0': [3],
+    'qingjing|0': [2], 'qingjing|1': [3], 'qingjing|69': [3],
+    'qingjing|96': [5], 'qingjing|116': [5], 'qingjing|125': [5],
+    'shengxuan|0': [2], 'shengxuan|13': [2], 'shengxuan|80': [6], 'shengxuan|85': [2],
+    'rangzai|0': [2], 'rangzai|1': [2], 'rangzai|20': [8],
+    'xinyin|0': [2], 'xinyin|50': [4], 'xinyin|51': [2]
   };
   var RMS_VOICED = 0.012;   /* 麦克风有声阈值（RMS） */
   /* v602 打分权重：完成度 40＋节奏 25＋音高 25＋气息 10（旧 45/25/30 已废）；
@@ -122,8 +128,8 @@
   var QING_AUTO = false;         /* 未定项：自动敲磬，用户未定前恒 false */
 
   /* ---------- 状态 ---------- */
-  var data = null;          /* {base, timeline, items:[147], sections:[{id,name,sing,items[]}]} */
-  var seg = 'all';          /* 'all' | 'seg1' | 'seg2' | 'seg3' */
+  var data = null;          /* {base, timeline, items:[466], sections:[{id,name,sing,items[]}]} */
+  var seg = 'all';          /* 'all' | 'seg1' | 'seg2' | 'seg3' | 'seg4' | 'seg5' | 'seg6' | 'seg7' */
   var curFile = 'seg1';
   var loopOne = false;
   var scoring = false;      /* 打分是否已武装（正在采样） */
@@ -145,7 +151,7 @@
   var opened = false;
   var loadPromise = null;
   /* ---------- 旋律引导状态（v594） ---------- */
-  var melody = null;         /* 归一化后 {version, segments:{seg1|2|3:{frames:[{t,f0_hz,note,voiced}],duration_s}}} */
+  var melody = null;         /* 归一化后 {version, segments:{seg1..7:{frames:[{t,f0_hz,note,voiced}],duration_s}}} */
   var melodyPromise = null;  /* 懒加载缓存；失败也缓存为 null，不阻塞播放器 */
   var melodyFailed = false;
   var lastMelodyNote = '';   /* 音高线当前音名（DOM 写去重用） */

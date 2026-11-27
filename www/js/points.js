@@ -9,8 +9,15 @@
  * 时间制：1 修为/分钟。计时类打卡按实记分钟；计次类每次按 25 分钟标准；
  * 每日经文推荐按推荐分钟数；跟唱按段时长×档位系数（90+ 2.0／75+ 1.5／
  * 60+ 1.0／<60 0.5），段时长不足 1 分钟按 1 分钟计，修为四舍五入取整。
- * 功德（每天最多 5，每件小事每天两边只算一次）：读经 +1、满分早晚课各 +1、
- * 当日第一次打卡（签到）+1；跟唱不给功德。
+ * 功德（2026-11-27 用户定，新口径）：修己的算修为，利他的算功德。
+ * 功德只靠三条路：① 捐修为换功德（5 修为 = 1 功德，每天最多换 5 个，
+ * 即每天最多捐 25 修为）；② 帮别人浇灵草 +1（每天最多 3 次，道观那边）；
+ * ③ 邀人一起共修 +1（道观那边）；④ 上供 +1（花修为摆供品，道观那边）。
+ * 读经、跟唱、早晚课、打坐都是自己修，只给修为，不给功德。功德每天总
+ * 上限还是 5。功德只花在赛博道观建殿上（长明灯 5／小工程 100／财神殿
+ * 500／文昌 800／玉皇 1200／三官 1600／斗姆 2000，每工程每人有捐献上限）。
+ * 境界按累计修为算，捐了不掉境；可用余额 = 累计修为 − 已捐修为 − 已兑换
+ * 修为（兑换功能另见设计文档待定）。
  * 跟唱重唱补差价：同一段同一天按当日最好成绩算，只补差价（新档位值 −
  * 已得值，高于 0 才补），低分/平分不得分；每段当日上限即最好档位值。
  * 本地先记账（localStorage wuri_points_v1），有后端时同步到
@@ -33,6 +40,22 @@ var WuriPoints = (function () {
   var DAILY_XIU_CAP = 100;          /* 每日修为上限 */
   var COUNT_MINUTES = 25;           /* 计次类每次按 25 分钟标准计 */
   var GONGDE_DAILY_CAP = 5;         /* 每日功德上限（与赛博道观同一口径） */
+  var DONATE_RATE = 5;              /* 捐修为换功德：5 修为 = 1 功德（2026-11-27 用户定） */
+  var DONATE_AMOUNTS = [5, 10, 25]; /* 快捷捐量（修为）→ 1/2/5 功德 */
+  /* 兑换目录（2026-11-27 用户定，修为计价；与后端 POINTS_CATALOG 同源，
+   * 改一处须同步改另一处。一次购买永久拥有；称号须达到对应境界。
+   * 壁纸 10 修为一张，由用户供图，暂无条目，到货后加 wp_*（kind 'wallpaper'）。
+   * 表情包/头像框沿用 v602 旧名；称号按新十境取名（旧 炼气/筑基/金丹/元婴
+   * 是已废的仙侠境界名，不再用）。两个 App 共用同一套目录与后端 redeem。 */
+  var CATALOG = {
+    emoji_fairy:  { cost: 15, kind: 'emoji', realm: 0 },
+    frame_teal:   { cost: 30, kind: 'frame', realm: 0 },
+    frame_gold:   { cost: 30, kind: 'frame', realm: 0 },
+    title_caiyao:       { cost: 50, kind: 'title', realm: 1 },
+    title_xiaozhoutian: { cost: 50, kind: 'title', realm: 2 },
+    title_dazhoutian:   { cost: 50, kind: 'title', realm: 3 },
+    title_dengzhen:     { cost: 50, kind: 'title', realm: 9 }
+  };
   /* 正统内丹十境（《钟吕传道集》五阶拆十境；门槛与赛博道观同一张表，
    * 见 virtual-daoguan-design/realm-alchemy-herbs.md）。task 为离境门槛
    * （做到才能进下一境）：第 3 境须完整做一次早课或晚课；第 5 境须连续
@@ -109,7 +132,7 @@ var WuriPoints = (function () {
 
   /* ---------- 账本 ---------- */
   function blankLedger() {
-    return { v: 2, device: uid(), events: [], server: null };
+    return { v: 2, device: uid(), events: [], redeems: [], activeTitle: null, server: null };
   }
   var ledger = blankLedger();
   function load() {
@@ -121,12 +144,15 @@ var WuriPoints = (function () {
       if (d.v === 2) {
         ledger = d;
         if (!ledger.device) ledger.device = uid();
+        /* v2 账本补字段（兑换是 2026-11-27 后加的，老账本没有这两项） */
+        if (!Array.isArray(ledger.redeems)) ledger.redeems = [];
+        if (!('activeTitle' in ledger)) ledger.activeTitle = null;
         return;
       }
       /* v1 → v2 迁移（2026-11-27 灵石退役）：只保留修为事件（x），灵石、
        * 兑换、续签、里程碑、称号字段全部丢弃，不转功德。 */
       if (d.v === 1) {
-        ledger = { v: 2, device: d.device || uid(), events: [], server: null };
+        ledger = { v: 2, device: d.device || uid(), events: [], redeems: [], activeTitle: null, server: null };
         d.events.forEach(function (e) {
           if (!e || typeof e.x !== 'number') return;
           ledger.events.push({ id: e.id || uid(), day: e.day, action: e.action,
@@ -141,10 +167,15 @@ var WuriPoints = (function () {
   }
   load();
 
+  /* 累计修为（境界用，捐了也不掉）＋已捐出修为＋已兑换修为＋可用余额 */
   function totals() {
-    var x = 0, g = 0;
-    ledger.events.forEach(function (e) { x += e.x || 0; g += e.g || 0; });
-    return { xiuxing: x, gongde: g };
+    var x = 0, g = 0, dn = 0, rd = 0;
+    ledger.events.forEach(function (e) {
+      x += e.x || 0; g += e.g || 0;
+      if (e.meta) dn += (e.meta.donated || 0) + (e.meta.spent || 0) + (e.meta.redeemed || 0);
+    });
+    (ledger.redeems || []).forEach(function (r) { rd += r.cost || 0; });
+    return { xiuxing: x, gongde: g, donated: dn, redeemed: rd, balance: x - dn - rd };
   }
   function todayXiuxing(day) {
     day = day || todayStr();
@@ -157,14 +188,6 @@ var WuriPoints = (function () {
     var s = 0;
     ledger.events.forEach(function (e) { if (e.day === day) s += e.g || 0; });
     return s;
-  }
-  /* 当日是否已有任何打卡事件（签到功德：当日第一次打卡 +1） */
-  function firstCheckinToday(day) {
-    day = day || todayStr();
-    for (var i = 0; i < ledger.events.length; i++) {
-      if (ledger.events[i].action === 'checkin' && ledger.events[i].day === day) return false;
-    }
-    return true;
   }
   function hasEvent(action, day, section, hid) {
     for (var i = 0; i < ledger.events.length; i++) {
@@ -269,9 +292,9 @@ var WuriPoints = (function () {
   }
 
   /* ---------- 记账核心：先本地落账，再异步同步 ----------
-   * award(action, baseX, meta, day)：baseX 为翻倍前修为；meta.g 为本次功德
-   * （0/1，每件小事每天只算一次；每日功德上限 5，超了截断，修为照给）。
-   * 每日修为上限 100 截断修为部分。 */
+   * award(action, baseX, meta, day)：baseX 为翻倍前修为。2026-11-27 新口径：
+   * award() 只记修为（g 恒为 0），功德只由 donateXiuxing() 入账（捐修为
+   * 换功德），任何修己路径都不能再直接给功德。每日修为上限 100 截断修为。 */
   function award(action, baseX, meta, day) {
     day = day || todayStr();
     meta = meta || {};
@@ -280,8 +303,8 @@ var WuriPoints = (function () {
     var remain = DAILY_XIU_CAP - todayXiuxing(day);
     var xAward = Math.max(0, Math.min(x, remain));
     var capped = xAward < x;
-    var g = Math.max(0, Math.min(meta.g || 0, GONGDE_DAILY_CAP - todayGongde(day)));
-    if (xAward === 0 && g === 0) {
+    var g = 0;
+    if (xAward === 0) {
       return { awarded: false, reason: capped ? 'cap' : 'zero', x: 0, g: 0, double: dbl, capped: capped };
     }
     var ev = { id: uid(), day: day, action: action, x: xAward, g: g,
@@ -292,6 +315,66 @@ var WuriPoints = (function () {
     syncPushSoon();
     renderCard();
     return { awarded: true, x: xAward, g: g, double: dbl, capped: capped, event: ev };
+  }
+  /* ---------- 捐修为换功德（2026-11-27 用户定：5 修为 = 1 功德） ----------
+   * 捐多少、换多少、每日上限、可用余额四道关全在本地先算（整捐整换，不拆零）；
+   * 后端是第二道校验（同口径：5:1、每日 5、余额）。捐出的修为进建殿池子，
+   * 累计修为（境界用）不动。道观那边的上供／浇别人草／邀人同样走这套账，
+   * 由道观端记账（action 'offering'/'water_help'/'invite'）。 */
+  function donateXiuxing(amount) {
+    var day = todayStr();
+    amount = Math.floor(Number(amount) || 0);
+    if (amount <= 0 || amount % DONATE_RATE !== 0) {
+      return { awarded: false, reason: 'bad-amount', x: 0, g: 0 };
+    }
+    var g = amount / DONATE_RATE;
+    var allowed = GONGDE_DAILY_CAP - todayGongde(day);
+    if (g > allowed) {
+      return { awarded: false, reason: 'gongde-cap', x: 0, g: 0, allowed: Math.max(0, allowed) };
+    }
+    var bal = totals().balance;
+    if (amount > bal) {
+      return { awarded: false, reason: 'not-enough', x: 0, g: 0, balance: bal };
+    }
+    var ev = { id: uid(), day: day, action: 'donate', x: 0, g: g,
+               meta: { donated: amount, rate: DONATE_RATE }, ts: Date.now(), s: 0 };
+    ledger.events.push(ev);
+    save();
+    syncPushSoon();
+    renderCard();
+    return { awarded: true, x: 0, g: g, donated: amount };
+  }
+  /* ---------- 修为兑换（2026-11-27 用户定，修为计价；两个 App 共用） ----------
+   * 只做数字物品；称号须达到对应境界；一次购买永久拥有。本地先记账
+   * （ledger.redeems），再异步同步到后端 /api/points/redeem（同一套目录，
+   * 后端是第二道校验：境界门槛＋可用余额＋去重）。 */
+  function isOwned(itemId) {
+    return (ledger.redeems || []).some(function (r) { return r.item === itemId; });
+  }
+  function redeem(itemId) {
+    var item = CATALOG[itemId];
+    if (!item) return { ok: false, reason: 'unknown-item' };
+    if (isOwned(itemId)) return { ok: true, dup: true, item: itemId };
+    var tot = totals();
+    if (tot.xiuxing < REALMS[item.realm].min) {
+      return { ok: false, reason: 'realm-locked', need: REALMS[item.realm].min };
+    }
+    if (tot.balance < item.cost) {
+      return { ok: false, reason: 'not-enough', balance: tot.balance, cost: item.cost };
+    }
+    ledger.redeems.push({ item: itemId, cost: item.cost, ts: Date.now(), s: 0 });
+    save();
+    syncPushSoon();
+    renderCard();
+    return { ok: true, item: itemId, cost: item.cost, balance: tot.balance - item.cost };
+  }
+  function setActiveTitle(itemId) {
+    if (!isOwned(itemId)) return { ok: false, reason: 'not-owned' };
+    if (!CATALOG[itemId] || CATALOG[itemId].kind !== 'title') return { ok: false, reason: 'not-title' };
+    ledger.activeTitle = itemId;
+    save();
+    renderCard();
+    return { ok: true };
   }
   /* 跟唱档位系数：90+ 2.0／75+ 1.5／60+ 1.0／<60 0.5；修为四舍五入取整 */
   function singCoeff(score) {
@@ -327,7 +410,7 @@ var WuriPoints = (function () {
   }
   /* 修行打卡（practice.js addRecord 每次调用）：计时类按实记分钟（secs/60
    * 四舍五入）；计次类每次 25 分钟标准，同习惯同日去重（早课/晚课每日各 1 次）。
-   * 功德：当日第一次打卡（签到）+1。 */
+   * 打卡只给修为，不给功德（2026-11-27 新口径：功德只靠捐修为／利他）。 */
   function habitType(hid) {
     try {
       var list = JSON.parse(localStorage.getItem(LS_DAKA_HABITS) || '[]');
@@ -348,15 +431,13 @@ var WuriPoints = (function () {
     if (type === 'timed') {
       var mins = Math.max(0, Math.round((secs || 0) / 60));
       if (mins <= 0) return { awarded: false, reason: 'zero', x: 0, g: 0 };
-      var gT = firstCheckinToday(day) ? 1 : 0;
-      var rt = award('checkin', mins, { hid: hid, kind: 'timed', minutes: mins, g: gT }, day);
+      var rt = award('checkin', mins, { hid: hid, kind: 'timed', minutes: mins }, day);
       return rt;
     }
     if (hasEvent('checkin', day, null, hid)) {
       return { awarded: false, reason: 'dup', x: 0, g: 0 };
     }
-    var gC = firstCheckinToday(day) ? 1 : 0;
-    var r = award('checkin', COUNT_MINUTES, { hid: hid, kind: 'count', minutes: COUNT_MINUTES, g: gC }, day);
+    var r = award('checkin', COUNT_MINUTES, { hid: hid, kind: 'count', minutes: COUNT_MINUTES }, day);
     return r;
   }
   /* ---------- 早课/晚课打卡验证（v602 第二次修订，设计文档第三节） ----------
@@ -369,7 +450,8 @@ var WuriPoints = (function () {
    * 实体书用户同样走此流程：App 只验证 App 内行为（打开、划到底、停留），
    * 书上内容靠自觉——荣誉制，与 v601 排名同一逻辑。
    * 记账口径：kind:'kegong'（服务端同名校验：minutes=可见分钟 1–25，
-   * 满分须 done 且 minutes≥10；同习惯同日去重）。满分 25 修为＋1 功德。 */
+   * 满分须 done 且 minutes≥10；同习惯同日去重）。满分 25 修为，不给功德
+   * （2026-11-27 新口径：早晚课是自己修，功德只靠捐修为）。 */
   var KE_FULL_MIN = 10;            /* 满分停留底线（分钟），防秒划到底，可调 */
   var KE_FULL_X = 25;              /* 满分修为（= 计次类 25 分钟标准） */
   var KE_DONE_FRAC = 0.90;         /* “划完”：当日功课部分覆盖率 ≥90% */
@@ -498,10 +580,8 @@ var WuriPoints = (function () {
     var visMin = Math.round(s.visibleSecs / 60);
     var scoreMin = Math.min(KE_FULL_X, Math.max(1, visMin));
     var x = full ? KE_FULL_X : scoreMin;
-    /* 功德：满分早晚课 +1；未满时若为当日第一次打卡，算签到 +1 */
-    var g = full ? 1 : (firstCheckinToday(s.day) ? 1 : 0);
     var meta = { hid: s.hid, kind: 'kegong', minutes: full ? KE_FULL_X : scoreMin,
-                 sid: s.sid, part: s.kind, done: !!s.done, visibleMin: visMin, g: g };
+                 sid: s.sid, part: s.kind, done: !!s.done, visibleMin: visMin };
     var r = award('checkin', x, meta, s.day);
     if (r.awarded) {
       s.awarded = true;
@@ -562,7 +642,7 @@ var WuriPoints = (function () {
     var day = todayStr();
     if (hasEvent('jing_read', day)) return { awarded: false, reason: 'dup', x: 0, g: 0 };
     var minutes = Math.max(1, Math.round(Number(rec.minutes) || 0));
-    var r = award('jing_read', minutes, { sid: sid, sec: secIdx, minutes: minutes, g: 1 }, day);
+    var r = award('jing_read', minutes, { sid: sid, sec: secIdx, minutes: minutes }, day);
     renderCard();
     return r;
   }
@@ -601,7 +681,8 @@ var WuriPoints = (function () {
   function syncPush() {
     if (syncBusy || typeof fetch !== 'function') return;
     var pendingE = ledger.events.filter(function (e) { return !e.s; });
-    if (!pendingE.length) { syncPull(); return; }
+    var pendingR = (ledger.redeems || []).filter(function (r) { return !r.s; });
+    if (!pendingE.length && !pendingR.length) { syncPull(); return; }
     syncBusy = true;
     var chain = Promise.resolve();
     pendingE.forEach(function (ev) {
@@ -615,6 +696,13 @@ var WuriPoints = (function () {
         }).catch(function () { /* 网络失败：留待下次 */ });
       });
     });
+    pendingR.forEach(function (rd) {
+      chain = chain.then(function () {
+        return postJSON(API + '/redeem', { device_id: ledger.device, item_id: rd.item })
+          .then(function (r) { if (r && r.ok) rd.s = 1; else if (r && r.ok === false) rd.s = 2; })
+          .catch(function () { /* 网络失败：留待下次 */ });
+      });
+    });
     chain.then(function () { save(); syncBusy = false; syncPull(); })
       .catch(function () { syncBusy = false; });
   }
@@ -623,7 +711,7 @@ var WuriPoints = (function () {
     fetch(API + '/state?device_id=' + encodeURIComponent(ledger.device))
       .then(function (r) { return r.json(); })
       .then(function (r) {
-        if (r && r.ok) { ledger.server = { xiuxing: r.xiuxing, gongde: (r.gongde != null ? r.gongde : null), streak: r.streak, ts: Date.now() }; save(); renderCard(); }
+        if (r && r.ok) { ledger.server = { xiuxing: r.xiuxing, gongde: (r.gongde != null ? r.gongde : null), redeemed: (r.redeemed != null ? r.redeemed : null), balance: (r.balance != null ? r.balance : null), streak: r.streak, ts: Date.now() }; save(); renderCard(); }
       })
       .catch(function () {});
   }
@@ -640,15 +728,19 @@ var WuriPoints = (function () {
     if (!host) return;
     var tot = totals(), ri = realmInfo(), st = streak();
     var todayX = todayXiuxing(), todayG = todayGongde();
-    var unsynced = ledger.events.filter(function (e) { return !e.s; }).length;
+    var unsynced = ledger.events.filter(function (e) { return !e.s; }).length +
+      (ledger.redeems || []).filter(function (r) { return !r.s; }).length;
     var tp = taskProgress(ri.task);
+    var activeTitle = ledger.activeTitle && CATALOG[ledger.activeTitle]
+      ? tr('points_item_' + ledger.activeTitle) : '';
     var html = '<div class="points-bal-row">' +
       '<div class="points-bal"><b>' + tot.xiuxing + '</b><span>' + esc(tr('points_xiuxing')) + '</span></div>' +
       '<div class="points-bal"><b>' + tot.gongde + '</b><span>' + esc(tr('points_gongde')) + '</span></div>' +
       '<div class="points-bal"><b>' + st.n + '</b><span>' + esc(tr('points_streak')) + '</span></div>' +
       '<div class="points-bal"><b>' + todayX + '/' + DAILY_XIU_CAP + '</b><span>' + esc(tr('points_today')) + '</span></div>' +
       '</div>' +
-      '<div class="points-realm"><span class="points-realm-name">' + esc(ri.name) + ' · ' + esc(ri.sub) + '</span></div>' +
+      '<div class="points-realm"><span class="points-realm-name">' + esc(ri.name) + ' · ' + esc(ri.sub) + '</span>' +
+      (activeTitle ? '<span class="points-title-active">' + esc(activeTitle) + '</span>' : '') + '</div>' +
       '<div class="points-progress"><div class="points-progress-bar" style="width:' +
       Math.round(ri.progress * 100) + '%"></div></div>' +
       '<p class="hint points-next">' + (ri.next
@@ -659,9 +751,40 @@ var WuriPoints = (function () {
         '（' + tp.have + '/' + tp.need + '）' + (tp.done ? ' ✓' : '') + '</p>';
     }
     html += '<p class="hint points-gongde-today">' + esc(tr('points_gongde_today', { n: todayG })) + '</p>';
+    html += '<p class="hint points-balance">' + esc(tr('points_balance', { n: tot.balance })) + ' · ' +
+      esc(tr('points_donate_rate')) + '</p>';
+    html += '<div class="btn-row points-donate-row">' + DONATE_AMOUNTS.map(function (m) {
+      var gg = m / DONATE_RATE;
+      var dis = (m > tot.balance || gg > GONGDE_DAILY_CAP - todayG) ? ' disabled' : '';
+      return '<button class="btn small points-donate-xiuxing" type="button" data-amount="' + m + '"' + dis + '>' +
+        esc(tr('points_donate_btn', { m: m, g: gg })) + '</button>';
+    }).join('') + '</div>';
+    html += '<p class="hint small" id="points-donate-msg"></p>';
     html += '<div class="btn-row"><button class="btn small" id="points-donate-btn" type="button">' +
       esc(tr('points_donate')) + '</button></div>' +
       '<p class="hint small">' + esc(tr('points_donate_hint')) + '</p>';
+    html += '<div class="points-redeem"><div class="row-title">' + esc(tr('points_redeem')) + '</div>';
+    Object.keys(CATALOG).forEach(function (id) {
+      var item = CATALOG[id];
+      var owned = isOwned(id);
+      var locked = tot.xiuxing < REALMS[item.realm].min;
+      var poor = tot.balance < item.cost;
+      var btn;
+      if (item.kind === 'title' && owned) {
+        btn = '<button class="btn small" data-points-title="' + esc(id) + '" type="button">' +
+          esc(ledger.activeTitle === id ? tr('points_active') : tr('points_activate')) + '</button>';
+      } else if (owned) {
+        btn = '<span class="points-owned">' + esc(tr('points_owned')) + '</span>';
+      } else if (locked) {
+        btn = '<span class="points-locked">' + esc(tr('points_need_realm')).replace('{realm}', REALMS[item.realm].name) + '</span>';
+      } else {
+        btn = '<button class="btn small" data-points-redeem="' + esc(id) + '" type="button"' +
+          (poor ? ' disabled' : '') + '>' + item.cost + ' ' + esc(tr('points_xiuxing')) + '</button>';
+      }
+      html += '<div class="points-item"><span class="points-item-name">' + esc(tr('points_item_' + id)) +
+        '<i>' + esc(tr('points_cat_' + item.kind)) + '</i></span>' + btn + '</div>';
+    });
+    html += '<p class="hint small">' + esc(tr('points_wallpaper_soon')) + '</p></div>';
     html += '<p class="hint small points-sync">' +
       (unsynced ? esc(tr('points_unsynced')).replace('{n}', String(unsynced)) : esc(tr('points_synced'))) +
       (ledger.server ? ' · ' + esc(tr('points_server')) + ' ' + ledger.server.xiuxing + '/' +
@@ -672,6 +795,32 @@ var WuriPoints = (function () {
     if (db) db.addEventListener('click', function () {
       try { window.open(DAOGUAN_URL, '_blank'); } catch (e) { location.href = DAOGUAN_URL; }
     });
+    var xbs = host.querySelectorAll ? host.querySelectorAll('.points-donate-xiuxing') : [];
+    for (var i = 0; i < xbs.length; i++) {
+      (function (btn) {
+        btn.addEventListener('click', function () {
+          var r = donateXiuxing(Number(btn.getAttribute('data-amount')));
+          var msg = document.getElementById('points-donate-msg');
+          if (msg) {
+            if (r.awarded) msg.textContent = tr('points_donate_done', { m: r.donated, g: r.g });
+            else if (r.reason === 'gongde-cap') msg.textContent = tr('points_donate_capped');
+            else if (r.reason === 'not-enough') msg.textContent = tr('points_donate_no_balance');
+          }
+        });
+      })(xbs[i]);
+    }
+    var rbs = host.querySelectorAll ? host.querySelectorAll('[data-points-redeem]') : [];
+    for (var j = 0; j < rbs.length; j++) {
+      (function (btn) {
+        btn.addEventListener('click', function () { redeem(btn.getAttribute('data-points-redeem')); });
+      })(rbs[j]);
+    }
+    var tbs = host.querySelectorAll ? host.querySelectorAll('[data-points-title]') : [];
+    for (var k = 0; k < tbs.length; k++) {
+      (function (btn) {
+        btn.addEventListener('click', function () { setActiveTitle(btn.getAttribute('data-points-title')); });
+      })(tbs[k]);
+    }
   }
 
   /* 我的页切到可见时再渲染一次（卡片在 tab-me 内，首屏不一定挂载） */
@@ -692,6 +841,8 @@ var WuriPoints = (function () {
   return {
     awardPractice: awardPractice, onDailyJingRead: onDailyJingRead,
     onDailyJingProgress: onDailyJingProgress,
+    donateXiuxing: donateXiuxing,
+    redeem: redeem, isOwned: isOwned, setActiveTitle: setActiveTitle,
     keTradition: keTradition, keSetTradition: keSetTradition, keTarget: keTarget,
     keStart: keStart, keEnd: keEnd, keStatus: keStatus, keProgress: keProgress,
     keEndIfOtherSid: keEndIfOtherSid, keReaderActive: keReaderActive, keTick: keTick,
@@ -707,6 +858,9 @@ var WuriPoints = (function () {
       REALMS: REALMS,
       DAILY_XIU_CAP: DAILY_XIU_CAP, COUNT_MINUTES: COUNT_MINUTES,
       GONGDE_DAILY_CAP: GONGDE_DAILY_CAP,
+      DONATE_RATE: DONATE_RATE, DONATE_AMOUNTS: DONATE_AMOUNTS,
+      donateXiuxing: donateXiuxing,
+      CATALOG: CATALOG, redeem: redeem, isOwned: isOwned, setActiveTitle: setActiveTitle,
       singCoeff: singCoeff, singTierValue: singTierValue,
       realmFor: realmFor, isDoubleDay: isDoubleDay,
       lunarDayOf: lunarDayOf, todayStr: todayStr, addDays: addDays,

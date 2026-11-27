@@ -14,6 +14,22 @@
     "seg3": {
       "file": "________9_v0oe.m4a",
       "duration": 407.957
+    },
+    "seg4": {
+      "file": "seg4.m4a",
+      "duration": 229.355
+    },
+    "seg5": {
+      "file": "seg5.m4a",
+      "duration": 151.189
+    },
+    "seg6": {
+      "file": "seg6.m4a",
+      "duration": 92.651
+    },
+    "seg7": {
+      "file": "seg7.m4a",
+      "duration": 75.413
     }
   },
   "lines": [
@@ -2865,6 +2881,6287 @@
       "ref_pitch_hz": 170.5,
       "ref_pitch_note": "F3",
       "voiced_frac": 0.625,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 0,
+      "text": "太上老君说常清静经",
+      "audio": "seg4",
+      "t0": 0.61,
+      "t1": 4.69,
+      "char_t0": [
+        0.61,
+        1.01,
+        1.49,
+        1.81,
+        2.21,
+        3.01,
+        3.41,
+        3.81,
+        4.21
+      ],
+      "ref_pitch_hz": 186.4,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.938,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 1,
+      "text": "老君曰",
+      "audio": "seg4",
+      "t0": 4.69,
+      "t1": 6.29,
+      "char_t0": [
+        4.69,
+        5.01,
+        5.49
+      ],
+      "ref_pitch_hz": 182.0,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.875,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 2,
+      "text": "大道无形",
+      "audio": "seg4",
+      "t0": 6.29,
+      "t1": 7.81,
+      "char_t0": [
+        6.29,
+        6.69,
+        7.17,
+        7.41
+      ],
+      "ref_pitch_hz": 215.6,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 0.903,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 3,
+      "text": "生育天地",
+      "audio": "seg4",
+      "t0": 7.81,
+      "t1": 9.33,
+      "char_t0": [
+        7.81,
+        8.21,
+        8.61,
+        9.01
+      ],
+      "ref_pitch_hz": 160.3,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 4,
+      "text": "大道无情",
+      "audio": "seg4",
+      "t0": 9.33,
+      "t1": 10.25,
+      "char_t0": [
+        9.33,
+        9.73,
+        10.13,
+        10.24
+      ],
+      "ref_pitch_hz": 178.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 5,
+      "text": "运行日月",
+      "audio": "seg4",
+      "t0": 10.25,
+      "t1": 12.33,
+      "char_t0": [
+        10.25,
+        11.13,
+        11.53,
+        11.85
+      ],
+      "ref_pitch_hz": 178.3,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.881,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 6,
+      "text": "大道无名",
+      "audio": "seg4",
+      "t0": 12.33,
+      "t1": 13.77,
+      "char_t0": [
+        12.33,
+        12.73,
+        13.05,
+        13.37
+      ],
+      "ref_pitch_hz": 178.1,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.966,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 7,
+      "text": "长养万物",
+      "audio": "seg4",
+      "t0": 13.77,
+      "t1": 15.85,
+      "char_t0": [
+        13.77,
+        14.17,
+        14.57,
+        14.89
+      ],
+      "ref_pitch_hz": 160.3,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 8,
+      "text": "吾不知其名",
+      "audio": "seg4",
+      "t0": 15.85,
+      "t1": 17.29,
+      "char_t0": [
+        15.85,
+        15.89,
+        15.93,
+        16.17,
+        16.57
+      ],
+      "ref_pitch_hz": 181.0,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.966,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 9,
+      "text": "强名曰道",
+      "audio": "seg4",
+      "t0": 17.29,
+      "t1": 18.82,
+      "char_t0": [
+        17.29,
+        17.69,
+        18.01,
+        18.33
+      ],
+      "ref_pitch_hz": 160.1,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 10,
+      "text": "夫道者",
+      "audio": "seg4",
+      "t0": 18.82,
+      "t1": 20.26,
+      "char_t0": [
+        18.82,
+        19.14,
+        19.46
+      ],
+      "ref_pitch_hz": 178.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.793,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 11,
+      "text": "有清有浊",
+      "audio": "seg4",
+      "t0": 20.26,
+      "t1": 21.62,
+      "char_t0": [
+        20.26,
+        20.5,
+        20.98,
+        21.22
+      ],
+      "ref_pitch_hz": 220.4,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 0.963,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 12,
+      "text": "有动有静",
+      "audio": "seg4",
+      "t0": 21.62,
+      "t1": 22.98,
+      "char_t0": [
+        21.62,
+        22.02,
+        22.34,
+        22.66
+      ],
+      "ref_pitch_hz": 159.7,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 13,
+      "text": "天清地浊",
+      "audio": "seg4",
+      "t0": 22.98,
+      "t1": 24.42,
+      "char_t0": [
+        22.98,
+        23.38,
+        23.78,
+        24.1
+      ],
+      "ref_pitch_hz": 178.2,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 14,
+      "text": "天动地静",
+      "audio": "seg4",
+      "t0": 24.42,
+      "t1": 26.57,
+      "char_t0": [
+        24.42,
+        24.82,
+        25.22,
+        25.54
+      ],
+      "ref_pitch_hz": 173.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.884,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 15,
+      "text": "男清女浊",
+      "audio": "seg4",
+      "t0": 26.57,
+      "t1": 27.37,
+      "char_t0": [
+        26.57,
+        26.65,
+        26.73,
+        26.97
+      ],
+      "ref_pitch_hz": 219.8,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 16,
+      "text": "男动女静",
+      "audio": "seg4",
+      "t0": 27.37,
+      "t1": 28.81,
+      "char_t0": [
+        27.37,
+        27.77,
+        28.09,
+        28.41
+      ],
+      "ref_pitch_hz": 161.8,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 17,
+      "text": "降本流末",
+      "audio": "seg4",
+      "t0": 28.81,
+      "t1": 30.25,
+      "char_t0": [
+        28.81,
+        29.21,
+        29.53,
+        29.85
+      ],
+      "ref_pitch_hz": 178.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 18,
+      "text": "而生万物",
+      "audio": "seg4",
+      "t0": 30.25,
+      "t1": 31.61,
+      "char_t0": [
+        30.25,
+        30.57,
+        30.97,
+        31.29
+      ],
+      "ref_pitch_hz": 161.8,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 19,
+      "text": "清者浊之源",
+      "audio": "seg4",
+      "t0": 31.61,
+      "t1": 34.92,
+      "char_t0": [
+        31.61,
+        32.01,
+        32.33,
+        32.65,
+        33.05
+      ],
+      "ref_pitch_hz": 206.7,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.985,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 20,
+      "text": "动者静之基",
+      "audio": "seg4",
+      "t0": 34.92,
+      "t1": 35.96,
+      "char_t0": [
+        34.92,
+        35.03,
+        35.27,
+        35.5,
+        35.73
+      ],
+      "ref_pitch_hz": 142.1,
+      "ref_pitch_note": "C#3",
+      "voiced_frac": 0.571,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 21,
+      "text": "人能常清静",
+      "audio": "seg4",
+      "t0": 35.96,
+      "t1": 38.04,
+      "char_t0": [
+        35.96,
+        36.28,
+        36.6,
+        36.92,
+        37.32
+      ],
+      "ref_pitch_hz": 175.3,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 22,
+      "text": "天地悉皆归",
+      "audio": "seg4",
+      "t0": 38.04,
+      "t1": 40.36,
+      "char_t0": [
+        38.04,
+        38.44,
+        38.76,
+        39.16,
+        39.56
+      ],
+      "ref_pitch_hz": 153.8,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.851,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 23,
+      "text": "夫人神好清",
+      "audio": "seg4",
+      "t0": 40.36,
+      "t1": 42.44,
+      "char_t0": [
+        40.36,
+        40.68,
+        41.0,
+        41.32,
+        41.64
+      ],
+      "ref_pitch_hz": 214.9,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 24,
+      "text": "而心扰之",
+      "audio": "seg4",
+      "t0": 42.44,
+      "t1": 44.3,
+      "char_t0": [
+        42.44,
+        42.68,
+        43.08,
+        43.48
+      ],
+      "ref_pitch_hz": 160.6,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.973,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 25,
+      "text": "人心好静",
+      "audio": "seg4",
+      "t0": 44.3,
+      "t1": 45.26,
+      "char_t0": [
+        44.3,
+        44.54,
+        44.7,
+        44.86
+      ],
+      "ref_pitch_hz": 179.4,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 26,
+      "text": "而欲牵之",
+      "audio": "seg4",
+      "t0": 45.26,
+      "t1": 46.62,
+      "char_t0": [
+        45.26,
+        45.58,
+        45.9,
+        46.3
+      ],
+      "ref_pitch_hz": 163.2,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.889,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 27,
+      "text": "常能遣其欲",
+      "audio": "seg4",
+      "t0": 46.62,
+      "t1": 48.86,
+      "char_t0": [
+        46.62,
+        47.1,
+        47.34,
+        47.66,
+        48.85
+      ],
+      "ref_pitch_hz": 213.0,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.956,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 28,
+      "text": "而心自静",
+      "audio": "seg4",
+      "t0": 48.86,
+      "t1": 50.22,
+      "char_t0": [
+        48.86,
+        49.1,
+        49.5,
+        49.9
+      ],
+      "ref_pitch_hz": 161.3,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 29,
+      "text": "澄其心",
+      "audio": "seg4",
+      "t0": 50.22,
+      "t1": 52.11,
+      "char_t0": [
+        50.22,
+        50.54,
+        50.94
+      ],
+      "ref_pitch_hz": 176.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.842,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 30,
+      "text": "而神自清",
+      "audio": "seg4",
+      "t0": 52.11,
+      "t1": 53.15,
+      "char_t0": [
+        52.11,
+        52.27,
+        52.43,
+        52.75
+      ],
+      "ref_pitch_hz": 156.7,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 31,
+      "text": "自然六欲不生",
+      "audio": "seg4",
+      "t0": 53.15,
+      "t1": 55.31,
+      "char_t0": [
+        53.15,
+        53.47,
+        53.95,
+        54.27,
+        54.59,
+        54.91
+      ],
+      "ref_pitch_hz": 218.3,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 32,
+      "text": "三毒消灭",
+      "audio": "seg4",
+      "t0": 55.31,
+      "t1": 56.67,
+      "char_t0": [
+        55.31,
+        55.71,
+        55.95,
+        56.35
+      ],
+      "ref_pitch_hz": 159.0,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 33,
+      "text": "所以不能者",
+      "audio": "seg4",
+      "t0": 56.67,
+      "t1": 58.91,
+      "char_t0": [
+        56.67,
+        57.15,
+        57.39,
+        57.79,
+        58.11
+      ],
+      "ref_pitch_hz": 177.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.867,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 34,
+      "text": "为心未澄",
+      "audio": "seg4",
+      "t0": 58.91,
+      "t1": 61.08,
+      "char_t0": [
+        58.91,
+        59.15,
+        59.63,
+        59.95
+      ],
+      "ref_pitch_hz": 170.4,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 35,
+      "text": "欲未遣也",
+      "audio": "seg4",
+      "t0": 61.08,
+      "t1": 61.72,
+      "char_t0": [
+        61.08,
+        61.4,
+        61.51,
+        61.61
+      ],
+      "ref_pitch_hz": 153.1,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 36,
+      "text": "能遣之者",
+      "audio": "seg4",
+      "t0": 61.72,
+      "t1": 63.16,
+      "char_t0": [
+        61.72,
+        62.04,
+        62.44,
+        62.84
+      ],
+      "ref_pitch_hz": 216.2,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 37,
+      "text": "内观其心",
+      "audio": "seg4",
+      "t0": 63.16,
+      "t1": 64.52,
+      "char_t0": [
+        63.16,
+        63.48,
+        63.88,
+        64.2
+      ],
+      "ref_pitch_hz": 214.2,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 38,
+      "text": "心无其心",
+      "audio": "seg4",
+      "t0": 64.52,
+      "t1": 66.04,
+      "char_t0": [
+        64.52,
+        65.0,
+        65.24,
+        65.64
+      ],
+      "ref_pitch_hz": 164.8,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.967,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 39,
+      "text": "外观其形",
+      "audio": "seg4",
+      "t0": 66.04,
+      "t1": 70.14,
+      "char_t0": [
+        66.04,
+        66.36,
+        66.68,
+        67.08
+      ],
+      "ref_pitch_hz": 175.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.707,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 40,
+      "text": "形无其形",
+      "audio": "seg4",
+      "t0": 70.14,
+      "t1": 70.46,
+      "char_t0": [
+        70.14,
+        70.43,
+        70.44,
+        70.45
+      ],
+      "ref_pitch_hz": 202.6,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 41,
+      "text": "远观其物",
+      "audio": "seg4",
+      "t0": 70.46,
+      "t1": 72.14,
+      "char_t0": [
+        70.46,
+        70.62,
+        70.78,
+        71.1
+      ],
+      "ref_pitch_hz": 188.0,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 42,
+      "text": "物无其物",
+      "audio": "seg4",
+      "t0": 72.14,
+      "t1": 72.86,
+      "char_t0": [
+        72.14,
+        72.27,
+        72.41,
+        72.54
+      ],
+      "ref_pitch_hz": 161.8,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 43,
+      "text": "三者既悟",
+      "audio": "seg4",
+      "t0": 72.86,
+      "t1": 74.38,
+      "char_t0": [
+        72.86,
+        73.26,
+        73.58,
+        73.9
+      ],
+      "ref_pitch_hz": 177.3,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 44,
+      "text": "唯见于空",
+      "audio": "seg4",
+      "t0": 74.38,
+      "t1": 76.64,
+      "char_t0": [
+        74.38,
+        74.7,
+        75.1,
+        75.42
+      ],
+      "ref_pitch_hz": 176.3,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.889,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 45,
+      "text": "观空亦空",
+      "audio": "seg4",
+      "t0": 76.64,
+      "t1": 77.2,
+      "char_t0": [
+        76.64,
+        76.68,
+        76.72,
+        76.81
+      ],
+      "ref_pitch_hz": 206.0,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 46,
+      "text": "空无所空",
+      "audio": "seg4",
+      "t0": 77.2,
+      "t1": 78.56,
+      "char_t0": [
+        77.2,
+        77.28,
+        77.92,
+        78.25
+      ],
+      "ref_pitch_hz": 160.6,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.964,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 47,
+      "text": "所空既无",
+      "audio": "seg4",
+      "t0": 78.56,
+      "t1": 80.81,
+      "char_t0": [
+        78.56,
+        78.97,
+        79.36,
+        79.69
+      ],
+      "ref_pitch_hz": 175.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 48,
+      "text": "无无亦无",
+      "audio": "seg4",
+      "t0": 80.81,
+      "t1": 81.61,
+      "char_t0": [
+        80.81,
+        80.91,
+        81.02,
+        81.12
+      ],
+      "ref_pitch_hz": 151.3,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.688,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 49,
+      "text": "无无既无",
+      "audio": "seg4",
+      "t0": 81.61,
+      "t1": 84.43,
+      "char_t0": [
+        81.61,
+        82.25,
+        82.41,
+        82.56
+      ],
+      "ref_pitch_hz": 178.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 50,
+      "text": "湛然常寂",
+      "audio": "seg4",
+      "t0": 84.43,
+      "t1": 84.75,
+      "char_t0": [
+        84.43,
+        84.51,
+        84.73,
+        84.74
+      ],
+      "ref_pitch_hz": 166.0,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 51,
+      "text": "寂无所寂",
+      "audio": "seg4",
+      "t0": 84.75,
+      "t1": 85.55,
+      "char_t0": [
+        84.75,
+        84.91,
+        85.07,
+        85.39
+      ],
+      "ref_pitch_hz": 177.4,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 52,
+      "text": "欲岂能生",
+      "audio": "seg4",
+      "t0": 85.55,
+      "t1": 87.31,
+      "char_t0": [
+        85.55,
+        86.11,
+        86.59,
+        86.83
+      ],
+      "ref_pitch_hz": 172.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.833,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 53,
+      "text": "欲既不生",
+      "audio": "seg4",
+      "t0": 87.31,
+      "t1": 88.67,
+      "char_t0": [
+        87.31,
+        87.55,
+        87.95,
+        88.27
+      ],
+      "ref_pitch_hz": 209.0,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 54,
+      "text": "即是真静",
+      "audio": "seg4",
+      "t0": 88.67,
+      "t1": 92.19,
+      "char_t0": [
+        88.67,
+        88.99,
+        89.39,
+        89.71
+      ],
+      "ref_pitch_hz": 176.2,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.971,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 55,
+      "text": "真常应物",
+      "audio": "seg4",
+      "t0": 92.19,
+      "t1": 93.64,
+      "char_t0": [
+        92.19,
+        92.55,
+        92.91,
+        93.28
+      ],
+      "ref_pitch_hz": 182.8,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.828,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 56,
+      "text": "真常得性",
+      "audio": "seg4",
+      "t0": 93.64,
+      "t1": 95.09,
+      "char_t0": [
+        93.64,
+        94.0,
+        94.37,
+        94.73
+      ],
+      "ref_pitch_hz": 180.3,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.966,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 57,
+      "text": "常应常静",
+      "audio": "seg4",
+      "t0": 95.09,
+      "t1": 96.54,
+      "char_t0": [
+        95.09,
+        95.45,
+        95.81,
+        96.18
+      ],
+      "ref_pitch_hz": 172.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 58,
+      "text": "常清静矣",
+      "audio": "seg4",
+      "t0": 96.54,
+      "t1": 97.99,
+      "char_t0": [
+        96.54,
+        96.9,
+        97.27,
+        97.63
+      ],
+      "ref_pitch_hz": 176.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 59,
+      "text": "如此清静",
+      "audio": "seg4",
+      "t0": 97.99,
+      "t1": 99.31,
+      "char_t0": [
+        97.99,
+        98.32,
+        98.65,
+        98.98
+      ],
+      "ref_pitch_hz": 174.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.778,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 60,
+      "text": "渐入真道",
+      "audio": "seg4",
+      "t0": 99.31,
+      "t1": 100.03,
+      "char_t0": [
+        99.31,
+        99.41,
+        99.52,
+        99.62
+      ],
+      "ref_pitch_hz": 208.5,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 61,
+      "text": "既入真道",
+      "audio": "seg4",
+      "t0": 100.03,
+      "t1": 100.42,
+      "char_t0": [
+        100.03,
+        100.11,
+        100.4,
+        100.41
+      ],
+      "ref_pitch_hz": 159.9,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 62,
+      "text": "名为得道",
+      "audio": "seg4",
+      "t0": 100.42,
+      "t1": 101.39,
+      "char_t0": [
+        100.42,
+        100.59,
+        100.75,
+        101.06
+      ],
+      "ref_pitch_hz": 166.2,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.947,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 63,
+      "text": "虽名得道",
+      "audio": "seg4",
+      "t0": 101.39,
+      "t1": 102.83,
+      "char_t0": [
+        101.39,
+        101.78,
+        102.19,
+        102.5
+      ],
+      "ref_pitch_hz": 175.4,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.966,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 64,
+      "text": "实无所得",
+      "audio": "seg4",
+      "t0": 102.83,
+      "t1": 106.4,
+      "char_t0": [
+        102.83,
+        103.22,
+        103.55,
+        103.94
+      ],
+      "ref_pitch_hz": 176.2,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.93,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 65,
+      "text": "为化众生",
+      "audio": "seg4",
+      "t0": 106.4,
+      "t1": 106.65,
+      "char_t0": [
+        106.4,
+        106.56,
+        106.59,
+        106.62
+      ],
+      "ref_pitch_hz": 175.3,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 66,
+      "text": "名为得道",
+      "audio": "seg4",
+      "t0": 106.65,
+      "t1": 107.28,
+      "char_t0": [
+        106.65,
+        106.74,
+        106.83,
+        106.88
+      ],
+      "ref_pitch_hz": 142.6,
+      "ref_pitch_note": "C#3",
+      "voiced_frac": 0.923,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 67,
+      "text": "能悟之者",
+      "audio": "seg4",
+      "t0": 107.28,
+      "t1": 108.64,
+      "char_t0": [
+        107.28,
+        107.6,
+        107.92,
+        108.24
+      ],
+      "ref_pitch_hz": 177.3,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 68,
+      "text": "可传圣道",
+      "audio": "seg4",
+      "t0": 108.64,
+      "t1": 110.08,
+      "char_t0": [
+        108.64,
+        108.96,
+        109.36,
+        109.76
+      ],
+      "ref_pitch_hz": 158.3,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.966,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 69,
+      "text": "老君曰",
+      "audio": "seg4",
+      "t0": 110.08,
+      "t1": 113.29,
+      "char_t0": [
+        110.08,
+        110.4,
+        110.8
+      ],
+      "ref_pitch_hz": 213.4,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.906,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 70,
+      "text": "上士无争",
+      "audio": "seg4",
+      "t0": 113.29,
+      "t1": 114.41,
+      "char_t0": [
+        113.29,
+        113.53,
+        113.77,
+        114.01
+      ],
+      "ref_pitch_hz": 159.0,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 71,
+      "text": "下士好争",
+      "audio": "seg4",
+      "t0": 114.41,
+      "t1": 114.73,
+      "char_t0": [
+        114.41,
+        114.7,
+        114.71,
+        114.72
+      ],
+      "ref_pitch_hz": 161.6,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 72,
+      "text": "上德不德",
+      "audio": "seg4",
+      "t0": 114.73,
+      "t1": 115.77,
+      "char_t0": [
+        114.73,
+        114.89,
+        115.05,
+        115.45
+      ],
+      "ref_pitch_hz": 178.2,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 73,
+      "text": "下德执德",
+      "audio": "seg4",
+      "t0": 115.77,
+      "t1": 117.37,
+      "char_t0": [
+        115.77,
+        116.17,
+        116.49,
+        116.89
+      ],
+      "ref_pitch_hz": 159.6,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.844,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 74,
+      "text": "执著之者",
+      "audio": "seg4",
+      "t0": 117.37,
+      "t1": 120.74,
+      "char_t0": [
+        117.37,
+        117.69,
+        118.01,
+        118.41
+      ],
+      "ref_pitch_hz": 181.2,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.97,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 75,
+      "text": "不名道德",
+      "audio": "seg4",
+      "t0": 120.74,
+      "t1": 122.18,
+      "char_t0": [
+        120.74,
+        121.14,
+        121.66,
+        121.92
+      ],
+      "ref_pitch_hz": 217.0,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 76,
+      "text": "众生所以不得真道者",
+      "audio": "seg4",
+      "t0": 122.18,
+      "t1": 123.7,
+      "char_t0": [
+        122.18,
+        122.34,
+        122.58,
+        122.63,
+        122.69,
+        122.74,
+        122.79,
+        122.85,
+        122.9
+      ],
+      "ref_pitch_hz": 217.9,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 77,
+      "text": "为有妄心",
+      "audio": "seg4",
+      "t0": 123.7,
+      "t1": 125.38,
+      "char_t0": [
+        123.7,
+        124.1,
+        124.26,
+        124.66
+      ],
+      "ref_pitch_hz": 159.3,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.794,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 78,
+      "text": "既有妄心",
+      "audio": "seg4",
+      "t0": 125.38,
+      "t1": 126.82,
+      "char_t0": [
+        125.38,
+        125.86,
+        126.18,
+        126.42
+      ],
+      "ref_pitch_hz": 176.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.931,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 79,
+      "text": "即惊其神",
+      "audio": "seg4",
+      "t0": 126.82,
+      "t1": 130.71,
+      "char_t0": [
+        126.82,
+        127.14,
+        127.46,
+        127.86
+      ],
+      "ref_pitch_hz": 174.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 80,
+      "text": "既惊其神",
+      "audio": "seg4",
+      "t0": 130.71,
+      "t1": 132.26,
+      "char_t0": [
+        130.71,
+        131.1,
+        131.49,
+        131.87
+      ],
+      "ref_pitch_hz": 175.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 81,
+      "text": "即著万物",
+      "audio": "seg4",
+      "t0": 132.26,
+      "t1": 133.81,
+      "char_t0": [
+        132.26,
+        132.65,
+        133.03,
+        133.42
+      ],
+      "ref_pitch_hz": 158.9,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.903,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 82,
+      "text": "既著万物",
+      "audio": "seg4",
+      "t0": 133.81,
+      "t1": 135.36,
+      "char_t0": [
+        133.81,
+        134.2,
+        134.59,
+        134.97
+      ],
+      "ref_pitch_hz": 214.7,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 0.903,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 83,
+      "text": "即生贪求",
+      "audio": "seg4",
+      "t0": 135.36,
+      "t1": 136.9,
+      "char_t0": [
+        135.36,
+        135.75,
+        136.13,
+        136.52
+      ],
+      "ref_pitch_hz": 157.3,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.967,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 84,
+      "text": "既生贪求",
+      "audio": "seg4",
+      "t0": 136.9,
+      "t1": 138.45,
+      "char_t0": [
+        136.9,
+        137.29,
+        137.68,
+        138.06
+      ],
+      "ref_pitch_hz": 176.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 85,
+      "text": "即是烦恼",
+      "audio": "seg4",
+      "t0": 138.45,
+      "t1": 140.0,
+      "char_t0": [
+        138.45,
+        138.84,
+        139.22,
+        139.61
+      ],
+      "ref_pitch_hz": 172.1,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.774,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 86,
+      "text": "烦恼妄想",
+      "audio": "seg4",
+      "t0": 140.0,
+      "t1": 141.55,
+      "char_t0": [
+        140.0,
+        140.39,
+        140.78,
+        141.16
+      ],
+      "ref_pitch_hz": 210.5,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 87,
+      "text": "忧苦身心",
+      "audio": "seg4",
+      "t0": 141.55,
+      "t1": 143.1,
+      "char_t0": [
+        141.55,
+        141.94,
+        142.32,
+        142.71
+      ],
+      "ref_pitch_hz": 175.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.935,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 88,
+      "text": "便遭浊辱",
+      "audio": "seg4",
+      "t0": 143.1,
+      "t1": 144.64,
+      "char_t0": [
+        143.1,
+        143.48,
+        143.87,
+        144.25
+      ],
+      "ref_pitch_hz": 176.4,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.968,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 89,
+      "text": "流浪生死",
+      "audio": "seg4",
+      "t0": 144.64,
+      "t1": 146.19,
+      "char_t0": [
+        144.64,
+        145.03,
+        145.41,
+        145.8
+      ],
+      "ref_pitch_hz": 185.0,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.806,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 90,
+      "text": "常沉苦海",
+      "audio": "seg4",
+      "t0": 146.19,
+      "t1": 147.74,
+      "char_t0": [
+        146.19,
+        146.58,
+        146.97,
+        147.35
+      ],
+      "ref_pitch_hz": 175.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.968,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 91,
+      "text": "永失真道",
+      "audio": "seg4",
+      "t0": 147.74,
+      "t1": 149.16,
+      "char_t0": [
+        147.74,
+        148.09,
+        148.45,
+        148.81
+      ],
+      "ref_pitch_hz": 174.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 92,
+      "text": "真常之道",
+      "audio": "seg4",
+      "t0": 149.16,
+      "t1": 150.58,
+      "char_t0": [
+        149.16,
+        149.51,
+        149.87,
+        150.23
+      ],
+      "ref_pitch_hz": 175.1,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.964,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 93,
+      "text": "悟者自得",
+      "audio": "seg4",
+      "t0": 150.58,
+      "t1": 152.01,
+      "char_t0": [
+        150.58,
+        150.94,
+        151.3,
+        151.65
+      ],
+      "ref_pitch_hz": 199.9,
+      "ref_pitch_note": "G3",
+      "voiced_frac": 0.552,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 94,
+      "text": "得悟道者",
+      "audio": "seg4",
+      "t0": 152.01,
+      "t1": 153.43,
+      "char_t0": [
+        152.01,
+        152.37,
+        152.72,
+        153.07
+      ],
+      "ref_pitch_hz": 214.9,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 95,
+      "text": "常清静矣",
+      "audio": "seg4",
+      "t0": 153.43,
+      "t1": 154.85,
+      "char_t0": [
+        153.43,
+        153.78,
+        154.14,
+        154.5
+      ],
+      "ref_pitch_hz": 161.4,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 96,
+      "text": "仙人葛翁曰",
+      "audio": "seg4",
+      "t0": 154.85,
+      "t1": 156.63,
+      "char_t0": [
+        154.85,
+        155.21,
+        155.56,
+        155.92,
+        156.27
+      ],
+      "ref_pitch_hz": 180.2,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.972,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 97,
+      "text": "吾得真道",
+      "audio": "seg4",
+      "t0": 156.63,
+      "t1": 158.05,
+      "char_t0": [
+        156.63,
+        156.99,
+        157.34,
+        157.69
+      ],
+      "ref_pitch_hz": 214.5,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 98,
+      "text": "曾诵此经万遍",
+      "audio": "seg4",
+      "t0": 158.05,
+      "t1": 160.18,
+      "char_t0": [
+        158.05,
+        158.41,
+        158.76,
+        159.12,
+        159.47,
+        159.83
+      ],
+      "ref_pitch_hz": 168.3,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 99,
+      "text": "此经是天人所习",
+      "audio": "seg4",
+      "t0": 160.18,
+      "t1": 162.37,
+      "char_t0": [
+        160.18,
+        160.49,
+        160.81,
+        161.12,
+        161.43,
+        161.74,
+        162.06
+      ],
+      "ref_pitch_hz": 188.8,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.886,
+      "align": "interp"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 100,
+      "text": "不传下士",
+      "audio": "seg4",
+      "t0": 162.37,
+      "t1": 162.69,
+      "char_t0": [
+        162.37,
+        162.45,
+        162.53,
+        162.61
+      ],
+      "ref_pitch_hz": 216.8,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 101,
+      "text": "吾昔受之于东华帝君",
+      "audio": "seg4",
+      "t0": 162.69,
+      "t1": 164.69,
+      "char_t0": [
+        162.69,
+        163.33,
+        163.39,
+        163.46,
+        163.52,
+        163.59,
+        163.65,
+        164.05,
+        164.37
+      ],
+      "ref_pitch_hz": 177.1,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 102,
+      "text": "东华帝君受之于金阙帝君",
+      "audio": "seg4",
+      "t0": 164.69,
+      "t1": 168.93,
+      "char_t0": [
+        164.69,
+        165.09,
+        165.41,
+        165.73,
+        166.05,
+        166.45,
+        166.77,
+        167.49,
+        167.81,
+        168.21,
+        168.53
+      ],
+      "ref_pitch_hz": 179.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.929,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 103,
+      "text": "金阙帝君受之于西王母",
+      "audio": "seg4",
+      "t0": 168.93,
+      "t1": 173.09,
+      "char_t0": [
+        168.93,
+        169.25,
+        169.65,
+        169.97,
+        170.29,
+        170.61,
+        171.01,
+        171.65,
+        172.05,
+        172.37
+      ],
+      "ref_pitch_hz": 210.9,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.928,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 104,
+      "text": "西王母皆口口相传",
+      "audio": "seg4",
+      "t0": 173.09,
+      "t1": 177.3,
+      "char_t0": [
+        173.09,
+        173.49,
+        173.81,
+        174.13,
+        174.53,
+        174.85,
+        175.17,
+        175.57
+      ],
+      "ref_pitch_hz": 176.3,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.952,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 105,
+      "text": "不记文字",
+      "audio": "seg4",
+      "t0": 177.3,
+      "t1": 178.29,
+      "char_t0": [
+        177.3,
+        177.62,
+        177.78,
+        178.27
+      ],
+      "ref_pitch_hz": 168.6,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 106,
+      "text": "吾今于世",
+      "audio": "seg4",
+      "t0": 178.29,
+      "t1": 178.66,
+      "char_t0": [
+        178.29,
+        178.31,
+        178.33,
+        178.34
+      ],
+      "ref_pitch_hz": 139.6,
+      "ref_pitch_note": "C#3",
+      "voiced_frac": 0.875,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 107,
+      "text": "书而录之",
+      "audio": "seg4",
+      "t0": 178.66,
+      "t1": 180.18,
+      "char_t0": [
+        178.66,
+        179.22,
+        179.46,
+        179.78
+      ],
+      "ref_pitch_hz": 178.1,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.833,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 108,
+      "text": "上士悟之",
+      "audio": "seg4",
+      "t0": 180.18,
+      "t1": 181.54,
+      "char_t0": [
+        180.18,
+        180.58,
+        180.9,
+        181.22
+      ],
+      "ref_pitch_hz": 214.2,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 0.963,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 109,
+      "text": "升为天官",
+      "audio": "seg4",
+      "t0": 181.54,
+      "t1": 184.51,
+      "char_t0": [
+        181.54,
+        181.94,
+        182.26,
+        182.66
+      ],
+      "ref_pitch_hz": 175.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.983,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 110,
+      "text": "中士修之",
+      "audio": "seg4",
+      "t0": 184.51,
+      "t1": 184.75,
+      "char_t0": [
+        184.51,
+        184.72,
+        184.73,
+        184.74
+      ],
+      "ref_pitch_hz": 157.5,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 111,
+      "text": "南宫列仙",
+      "audio": "seg4",
+      "t0": 184.75,
+      "t1": 185.79,
+      "char_t0": [
+        184.75,
+        184.91,
+        185.07,
+        185.4
+      ],
+      "ref_pitch_hz": 174.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.857,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 112,
+      "text": "下士得之",
+      "audio": "seg4",
+      "t0": 185.79,
+      "t1": 187.16,
+      "char_t0": [
+        185.79,
+        186.12,
+        186.51,
+        186.84
+      ],
+      "ref_pitch_hz": 210.6,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.929,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 113,
+      "text": "在世长年",
+      "audio": "seg4",
+      "t0": 187.16,
+      "t1": 188.59,
+      "char_t0": [
+        187.16,
+        187.47,
+        187.88,
+        188.19
+      ],
+      "ref_pitch_hz": 158.2,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 114,
+      "text": "游行三界",
+      "audio": "seg4",
+      "t0": 188.59,
+      "t1": 191.73,
+      "char_t0": [
+        188.59,
+        188.91,
+        189.24,
+        189.63
+      ],
+      "ref_pitch_hz": 174.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.937,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 115,
+      "text": "升入金门",
+      "audio": "seg4",
+      "t0": 191.73,
+      "t1": 192.21,
+      "char_t0": [
+        191.73,
+        191.77,
+        191.81,
+        192.2
+      ],
+      "ref_pitch_hz": 208.4,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 116,
+      "text": "左玄真人曰",
+      "audio": "seg4",
+      "t0": 192.21,
+      "t1": 193.57,
+      "char_t0": [
+        192.21,
+        192.32,
+        192.42,
+        192.53,
+        192.93
+      ],
+      "ref_pitch_hz": 211.1,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 117,
+      "text": "学道之士",
+      "audio": "seg4",
+      "t0": 193.57,
+      "t1": 195.01,
+      "char_t0": [
+        193.57,
+        193.97,
+        194.29,
+        194.61
+      ],
+      "ref_pitch_hz": 160.8,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.966,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 118,
+      "text": "持诵此经者",
+      "audio": "seg4",
+      "t0": 195.01,
+      "t1": 197.17,
+      "char_t0": [
+        195.01,
+        195.41,
+        195.73,
+        196.13,
+        196.53
+      ],
+      "ref_pitch_hz": 178.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.884,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 119,
+      "text": "即得十天善神",
+      "audio": "seg4",
+      "t0": 197.17,
+      "t1": 200.39,
+      "char_t0": [
+        197.17,
+        197.57,
+        197.89,
+        198.21,
+        198.61,
+        198.93
+      ],
+      "ref_pitch_hz": 175.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.922,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 120,
+      "text": "拥护其身",
+      "audio": "seg4",
+      "t0": 200.39,
+      "t1": 200.71,
+      "char_t0": [
+        200.39,
+        200.43,
+        200.52,
+        200.62
+      ],
+      "ref_pitch_hz": 140.1,
+      "ref_pitch_note": "C#3",
+      "voiced_frac": 0.857,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 121,
+      "text": "然后玉符保神",
+      "audio": "seg4",
+      "t0": 200.71,
+      "t1": 202.79,
+      "char_t0": [
+        200.71,
+        201.11,
+        201.43,
+        201.75,
+        202.07,
+        202.39
+      ],
+      "ref_pitch_hz": 212.1,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 122,
+      "text": "金液炼形",
+      "audio": "seg4",
+      "t0": 202.79,
+      "t1": 204.15,
+      "char_t0": [
+        202.79,
+        203.19,
+        203.51,
+        203.83
+      ],
+      "ref_pitch_hz": 161.4,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 123,
+      "text": "形神俱妙",
+      "audio": "seg4",
+      "t0": 204.15,
+      "t1": 205.67,
+      "char_t0": [
+        204.15,
+        204.55,
+        204.87,
+        205.19
+      ],
+      "ref_pitch_hz": 176.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 124,
+      "text": "与道合真",
+      "audio": "seg4",
+      "t0": 205.67,
+      "t1": 208.29,
+      "char_t0": [
+        205.67,
+        205.99,
+        206.31,
+        206.63
+      ],
+      "ref_pitch_hz": 179.8,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.981,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 125,
+      "text": "正一真人曰",
+      "audio": "seg4",
+      "t0": 208.29,
+      "t1": 209.89,
+      "char_t0": [
+        208.29,
+        208.45,
+        209.57,
+        209.87,
+        209.88
+      ],
+      "ref_pitch_hz": 180.2,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.844,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 126,
+      "text": "人家有此经",
+      "audio": "seg4",
+      "t0": 209.89,
+      "t1": 211.73,
+      "char_t0": [
+        209.89,
+        210.09,
+        210.29,
+        210.61,
+        210.93
+      ],
+      "ref_pitch_hz": 155.1,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.838,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 127,
+      "text": "悟解之者",
+      "audio": "seg4",
+      "t0": 211.73,
+      "t1": 213.01,
+      "char_t0": [
+        211.73,
+        211.97,
+        212.37,
+        212.69
+      ],
+      "ref_pitch_hz": 174.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 128,
+      "text": "灾障不干",
+      "audio": "seg4",
+      "t0": 213.01,
+      "t1": 214.45,
+      "char_t0": [
+        213.01,
+        213.41,
+        213.73,
+        214.05
+      ],
+      "ref_pitch_hz": 159.0,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.964,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 129,
+      "text": "众圣护门",
+      "audio": "seg4",
+      "t0": 214.45,
+      "t1": 216.13,
+      "char_t0": [
+        214.45,
+        214.85,
+        215.01,
+        215.49
+      ],
+      "ref_pitch_hz": 211.7,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 130,
+      "text": "神升上界",
+      "audio": "seg4",
+      "t0": 216.13,
+      "t1": 217.18,
+      "char_t0": [
+        216.13,
+        216.46,
+        216.78,
+        216.98
+      ],
+      "ref_pitch_hz": 163.3,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 131,
+      "text": "朝拜高真",
+      "audio": "seg4",
+      "t0": 217.18,
+      "t1": 218.53,
+      "char_t0": [
+        217.18,
+        217.57,
+        217.9,
+        218.22
+      ],
+      "ref_pitch_hz": 175.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 132,
+      "text": "功满德就",
+      "audio": "seg4",
+      "t0": 218.53,
+      "t1": 219.9,
+      "char_t0": [
+        218.53,
+        218.85,
+        219.09,
+        219.57
+      ],
+      "ref_pitch_hz": 161.4,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.926,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 133,
+      "text": "相感帝君",
+      "audio": "seg4",
+      "t0": 219.9,
+      "t1": 221.34,
+      "char_t0": [
+        219.9,
+        220.38,
+        220.69,
+        221.01
+      ],
+      "ref_pitch_hz": 213.3,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.931,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 134,
+      "text": "诵持不退",
+      "audio": "seg4",
+      "t0": 221.34,
+      "t1": 223.11,
+      "char_t0": [
+        221.34,
+        221.74,
+        222.13,
+        222.38
+      ],
+      "ref_pitch_hz": 158.7,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 135,
+      "text": "身腾紫云",
+      "audio": "seg4",
+      "t0": 223.11,
+      "t1": 224.15,
+      "char_t0": [
+        223.11,
+        223.43,
+        223.59,
+        223.75
+      ],
+      "ref_pitch_hz": 174.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "qingjing",
+      "section_name": "常清静经",
+      "line_idx": 136,
+      "text": "太上老君说常清静经",
+      "audio": "seg4",
+      "t0": 224.15,
+      "t1": 228.0,
+      "char_t0": [
+        224.15,
+        224.55,
+        224.63,
+        225.27,
+        225.59,
+        226.31,
+        226.63,
+        227.03,
+        227.35
+      ],
+      "ref_pitch_hz": 184.6,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.974,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 0,
+      "text": "太上洞玄灵宝升玄消灾护命妙经",
+      "audio": "seg5",
+      "t0": 0.66,
+      "t1": 5.46,
+      "char_t0": [
+        0.66,
+        0.98,
+        1.38,
+        1.62,
+        2.1,
+        2.42,
+        2.66,
+        3.06,
+        3.38,
+        3.78,
+        4.18,
+        4.5,
+        4.82,
+        5.14
+      ],
+      "ref_pitch_hz": 180.2,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.969,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 1,
+      "text": "稽首皈依众妙道",
+      "audio": "seg5",
+      "t0": 5.46,
+      "t1": 8.34,
+      "char_t0": [
+        5.46,
+        5.86,
+        6.34,
+        6.42,
+        6.98,
+        7.3,
+        7.62
+      ],
+      "ref_pitch_hz": 218.2,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 0.982,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 2,
+      "text": "志心恭敬二玄真",
+      "audio": "seg5",
+      "t0": 8.34,
+      "t1": 11.14,
+      "char_t0": [
+        8.34,
+        8.66,
+        9.06,
+        9.38,
+        9.78,
+        10.02,
+        10.5
+      ],
+      "ref_pitch_hz": 163.0,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.911,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 3,
+      "text": "今运一心心所议",
+      "audio": "seg5",
+      "t0": 11.14,
+      "t1": 13.86,
+      "char_t0": [
+        11.14,
+        12.18,
+        12.31,
+        12.45,
+        12.58,
+        12.9,
+        13.3
+      ],
+      "ref_pitch_hz": 180.9,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.945,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 4,
+      "text": "粗识此经经所因",
+      "audio": "seg5",
+      "t0": 13.86,
+      "t1": 18.05,
+      "char_t0": [
+        13.86,
+        14.42,
+        14.5,
+        14.9,
+        15.22,
+        15.54,
+        15.94
+      ],
+      "ref_pitch_hz": 176.3,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.88,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 5,
+      "text": "空色色空无有性",
+      "audio": "seg5",
+      "t0": 18.05,
+      "t1": 19.33,
+      "char_t0": [
+        18.05,
+        18.32,
+        18.38,
+        18.43,
+        18.49,
+        18.55,
+        18.61
+      ],
+      "ref_pitch_hz": 218.9,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 0.923,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 6,
+      "text": "有无无有色空均",
+      "audio": "seg5",
+      "t0": 19.33,
+      "t1": 22.13,
+      "char_t0": [
+        19.33,
+        19.73,
+        20.37,
+        20.53,
+        20.69,
+        21.01,
+        21.41
+      ],
+      "ref_pitch_hz": 160.6,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.893,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 7,
+      "text": "慧风出自天尊力",
+      "audio": "seg5",
+      "t0": 22.13,
+      "t1": 24.77,
+      "char_t0": [
+        22.13,
+        22.53,
+        22.85,
+        23.17,
+        23.49,
+        23.81,
+        24.21
+      ],
+      "ref_pitch_hz": 179.7,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.962,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 8,
+      "text": "扫除心界不遗尘",
+      "audio": "seg5",
+      "t0": 24.77,
+      "t1": 27.65,
+      "char_t0": [
+        24.77,
+        25.17,
+        25.49,
+        25.89,
+        26.21,
+        26.61,
+        26.85
+      ],
+      "ref_pitch_hz": 160.8,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.877,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 9,
+      "text": "惟愿神光常拥护",
+      "audio": "seg5",
+      "t0": 27.65,
+      "t1": 32.58,
+      "char_t0": [
+        27.65,
+        28.05,
+        28.29,
+        28.69,
+        29.01,
+        29.41,
+        29.65
+      ],
+      "ref_pitch_hz": 184.6,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.99,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 10,
+      "text": "证盟今日守心人",
+      "audio": "seg5",
+      "t0": 32.58,
+      "t1": 35.11,
+      "char_t0": [
+        32.58,
+        32.94,
+        33.3,
+        33.66,
+        34.03,
+        34.39,
+        34.75
+      ],
+      "ref_pitch_hz": 178.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.863,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 11,
+      "text": "今日守心何所证",
+      "audio": "seg5",
+      "t0": 35.11,
+      "t1": 37.64,
+      "char_t0": [
+        35.11,
+        35.47,
+        35.83,
+        36.19,
+        36.56,
+        36.92,
+        37.28
+      ],
+      "ref_pitch_hz": 176.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 12,
+      "text": "不失凡身得道身",
+      "audio": "seg5",
+      "t0": 37.64,
+      "t1": 40.17,
+      "char_t0": [
+        37.64,
+        38.0,
+        38.36,
+        38.72,
+        39.09,
+        39.45,
+        39.81
+      ],
+      "ref_pitch_hz": 211.7,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.824,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 13,
+      "text": "尔时元始天尊",
+      "audio": "seg5",
+      "t0": 40.17,
+      "t1": 42.34,
+      "char_t0": [
+        40.17,
+        40.53,
+        40.89,
+        41.26,
+        41.62,
+        41.98
+      ],
+      "ref_pitch_hz": 217.3,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 14,
+      "text": "在七宝林中",
+      "audio": "seg5",
+      "t0": 42.34,
+      "t1": 43.85,
+      "char_t0": [
+        42.34,
+        42.64,
+        42.94,
+        43.25,
+        43.55
+      ],
+      "ref_pitch_hz": 178.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 15,
+      "text": "五明宫内",
+      "audio": "seg5",
+      "t0": 43.85,
+      "t1": 44.17,
+      "char_t0": [
+        43.85,
+        43.89,
+        43.93,
+        44.01
+      ],
+      "ref_pitch_hz": 140.3,
+      "ref_pitch_note": "C#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 16,
+      "text": "与无极圣众",
+      "audio": "seg5",
+      "t0": 44.17,
+      "t1": 46.17,
+      "char_t0": [
+        44.17,
+        44.49,
+        44.81,
+        45.13,
+        45.53
+      ],
+      "ref_pitch_hz": 179.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.925,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 17,
+      "text": "俱放无极光明",
+      "audio": "seg5",
+      "t0": 46.17,
+      "t1": 48.25,
+      "char_t0": [
+        46.17,
+        46.57,
+        46.89,
+        47.21,
+        47.53,
+        47.85
+      ],
+      "ref_pitch_hz": 162.4,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.951,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 18,
+      "text": "照无极世界",
+      "audio": "seg5",
+      "t0": 48.25,
+      "t1": 50.33,
+      "char_t0": [
+        48.25,
+        48.89,
+        49.05,
+        49.21,
+        49.61
+      ],
+      "ref_pitch_hz": 212.6,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 19,
+      "text": "观无极众生",
+      "audio": "seg5",
+      "t0": 50.33,
+      "t1": 52.89,
+      "char_t0": [
+        50.33,
+        50.65,
+        50.97,
+        51.29,
+        51.61
+      ],
+      "ref_pitch_hz": 161.5,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.843,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 20,
+      "text": "受无极苦恼",
+      "audio": "seg5",
+      "t0": 52.89,
+      "t1": 54.33,
+      "char_t0": [
+        52.89,
+        52.97,
+        53.13,
+        53.29,
+        53.69
+      ],
+      "ref_pitch_hz": 178.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 21,
+      "text": "宛转世间",
+      "audio": "seg5",
+      "t0": 54.33,
+      "t1": 55.53,
+      "char_t0": [
+        54.33,
+        54.65,
+        54.97,
+        55.21
+      ],
+      "ref_pitch_hz": 213.0,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 22,
+      "text": "轮回生死",
+      "audio": "seg5",
+      "t0": 55.53,
+      "t1": 56.89,
+      "char_t0": [
+        55.53,
+        55.93,
+        56.25,
+        56.57
+      ],
+      "ref_pitch_hz": 159.9,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.963,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 23,
+      "text": "漂浪爱河",
+      "audio": "seg5",
+      "t0": 56.89,
+      "t1": 58.25,
+      "char_t0": [
+        56.89,
+        57.29,
+        57.85,
+        57.93
+      ],
+      "ref_pitch_hz": 175.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 24,
+      "text": "流吹欲海",
+      "audio": "seg5",
+      "t0": 58.25,
+      "t1": 61.74,
+      "char_t0": [
+        58.25,
+        58.57,
+        59.21,
+        60.48
+      ],
+      "ref_pitch_hz": 175.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 25,
+      "text": "沉滞声色",
+      "audio": "seg5",
+      "t0": 61.74,
+      "t1": 63.66,
+      "char_t0": [
+        61.74,
+        62.22,
+        62.7,
+        63.18
+      ],
+      "ref_pitch_hz": 176.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 26,
+      "text": "迷惑有无",
+      "audio": "seg5",
+      "t0": 63.66,
+      "t1": 65.58,
+      "char_t0": [
+        63.66,
+        64.14,
+        64.62,
+        65.1
+      ],
+      "ref_pitch_hz": 164.9,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.868,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 27,
+      "text": "无空有空",
+      "audio": "seg5",
+      "t0": 65.58,
+      "t1": 67.5,
+      "char_t0": [
+        65.58,
+        66.06,
+        66.54,
+        67.02
+      ],
+      "ref_pitch_hz": 177.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 28,
+      "text": "无色有色",
+      "audio": "seg5",
+      "t0": 67.5,
+      "t1": 69.43,
+      "char_t0": [
+        67.5,
+        67.98,
+        68.47,
+        68.95
+      ],
+      "ref_pitch_hz": 176.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 29,
+      "text": "无无有无",
+      "audio": "seg5",
+      "t0": 69.43,
+      "t1": 71.35,
+      "char_t0": [
+        69.43,
+        69.91,
+        70.39,
+        70.87
+      ],
+      "ref_pitch_hz": 177.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 30,
+      "text": "有有无有",
+      "audio": "seg5",
+      "t0": 71.35,
+      "t1": 73.27,
+      "char_t0": [
+        71.35,
+        71.83,
+        72.31,
+        72.79
+      ],
+      "ref_pitch_hz": 215.6,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 31,
+      "text": "终始暗昧",
+      "audio": "seg5",
+      "t0": 73.27,
+      "t1": 75.2,
+      "char_t0": [
+        73.27,
+        73.75,
+        74.23,
+        74.72
+      ],
+      "ref_pitch_hz": 218.0,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 32,
+      "text": "不能自明",
+      "audio": "seg5",
+      "t0": 75.2,
+      "t1": 77.12,
+      "char_t0": [
+        75.2,
+        75.68,
+        76.16,
+        76.64
+      ],
+      "ref_pitch_hz": 183.2,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 33,
+      "text": "毕竟迷惑",
+      "audio": "seg5",
+      "t0": 77.12,
+      "t1": 78.43,
+      "char_t0": [
+        77.12,
+        77.45,
+        77.78,
+        78.1
+      ],
+      "ref_pitch_hz": 158.4,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.731,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 34,
+      "text": "天尊告曰",
+      "audio": "seg5",
+      "t0": 78.43,
+      "t1": 79.74,
+      "char_t0": [
+        78.43,
+        78.76,
+        79.09,
+        79.41
+      ],
+      "ref_pitch_hz": 179.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 35,
+      "text": "汝等众生",
+      "audio": "seg5",
+      "t0": 79.74,
+      "t1": 81.06,
+      "char_t0": [
+        79.74,
+        80.07,
+        80.4,
+        80.73
+      ],
+      "ref_pitch_hz": 175.1,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 36,
+      "text": "从不有中有",
+      "audio": "seg5",
+      "t0": 81.06,
+      "t1": 82.69,
+      "char_t0": [
+        81.06,
+        81.39,
+        81.71,
+        82.04,
+        82.36
+      ],
+      "ref_pitch_hz": 178.1,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.969,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 37,
+      "text": "不无中无",
+      "audio": "seg5",
+      "t0": 82.69,
+      "t1": 84.01,
+      "char_t0": [
+        82.69,
+        83.02,
+        83.35,
+        83.68
+      ],
+      "ref_pitch_hz": 166.8,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.778,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 38,
+      "text": "不色中色",
+      "audio": "seg5",
+      "t0": 84.01,
+      "t1": 85.32,
+      "char_t0": [
+        84.01,
+        84.34,
+        84.66,
+        84.99
+      ],
+      "ref_pitch_hz": 178.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.962,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 39,
+      "text": "不空中空",
+      "audio": "seg5",
+      "t0": 85.32,
+      "t1": 86.63,
+      "char_t0": [
+        85.32,
+        85.65,
+        85.97,
+        86.3
+      ],
+      "ref_pitch_hz": 171.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 40,
+      "text": "非有为有",
+      "audio": "seg5",
+      "t0": 86.63,
+      "t1": 87.94,
+      "char_t0": [
+        86.63,
+        86.96,
+        87.28,
+        87.61
+      ],
+      "ref_pitch_hz": 174.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 41,
+      "text": "非无为无",
+      "audio": "seg5",
+      "t0": 87.94,
+      "t1": 89.25,
+      "char_t0": [
+        87.94,
+        88.27,
+        88.59,
+        88.92
+      ],
+      "ref_pitch_hz": 162.6,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.923,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 42,
+      "text": "非色为色",
+      "audio": "seg5",
+      "t0": 89.25,
+      "t1": 90.56,
+      "char_t0": [
+        89.25,
+        89.58,
+        89.91,
+        90.23
+      ],
+      "ref_pitch_hz": 175.2,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 43,
+      "text": "非空为空",
+      "audio": "seg5",
+      "t0": 90.56,
+      "t1": 91.88,
+      "char_t0": [
+        90.56,
+        90.89,
+        91.22,
+        91.55
+      ],
+      "ref_pitch_hz": 170.3,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.769,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 44,
+      "text": "空即是空",
+      "audio": "seg5",
+      "t0": 91.88,
+      "t1": 93.19,
+      "char_t0": [
+        91.88,
+        92.21,
+        92.53,
+        92.86
+      ],
+      "ref_pitch_hz": 210.7,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 45,
+      "text": "空无定空",
+      "audio": "seg5",
+      "t0": 93.19,
+      "t1": 94.5,
+      "char_t0": [
+        93.19,
+        93.52,
+        93.84,
+        94.17
+      ],
+      "ref_pitch_hz": 166.0,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 46,
+      "text": "色即是色",
+      "audio": "seg5",
+      "t0": 94.5,
+      "t1": 95.81,
+      "char_t0": [
+        94.5,
+        94.83,
+        95.16,
+        95.48
+      ],
+      "ref_pitch_hz": 214.6,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 47,
+      "text": "色无定色",
+      "audio": "seg5",
+      "t0": 95.81,
+      "t1": 97.12,
+      "char_t0": [
+        95.81,
+        96.14,
+        96.47,
+        96.79
+      ],
+      "ref_pitch_hz": 171.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.962,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 48,
+      "text": "即色是空",
+      "audio": "seg5",
+      "t0": 97.12,
+      "t1": 98.43,
+      "char_t0": [
+        97.12,
+        97.45,
+        97.78,
+        98.1
+      ],
+      "ref_pitch_hz": 175.4,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.962,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 49,
+      "text": "即空是色",
+      "audio": "seg5",
+      "t0": 98.43,
+      "t1": 99.45,
+      "char_t0": [
+        98.43,
+        98.69,
+        98.94,
+        99.2
+      ],
+      "ref_pitch_hz": 176.2,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 50,
+      "text": "若能知空不空",
+      "audio": "seg5",
+      "t0": 99.45,
+      "t1": 102.01,
+      "char_t0": [
+        99.45,
+        99.53,
+        100.25,
+        101.05,
+        101.29,
+        101.69
+      ],
+      "ref_pitch_hz": 177.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.904,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 51,
+      "text": "知色不色",
+      "audio": "seg5",
+      "t0": 102.01,
+      "t1": 102.97,
+      "char_t0": [
+        102.01,
+        102.21,
+        102.41,
+        102.96
+      ],
+      "ref_pitch_hz": 164.0,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 52,
+      "text": "名为照了",
+      "audio": "seg5",
+      "t0": 102.97,
+      "t1": 104.33,
+      "char_t0": [
+        102.97,
+        103.01,
+        103.05,
+        103.37
+      ],
+      "ref_pitch_hz": 175.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 53,
+      "text": "始达妙音",
+      "audio": "seg5",
+      "t0": 104.33,
+      "t1": 105.13,
+      "char_t0": [
+        104.33,
+        104.73,
+        104.81,
+        105.05
+      ],
+      "ref_pitch_hz": 173.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 54,
+      "text": "识无空法",
+      "audio": "seg5",
+      "t0": 105.13,
+      "t1": 106.96,
+      "char_t0": [
+        105.13,
+        105.37,
+        105.77,
+        106.01
+      ],
+      "ref_pitch_hz": 198.7,
+      "ref_pitch_note": "G3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 55,
+      "text": "洞观无碍",
+      "audio": "seg5",
+      "t0": 106.96,
+      "t1": 107.94,
+      "char_t0": [
+        106.96,
+        107.2,
+        107.45,
+        107.69
+      ],
+      "ref_pitch_hz": 174.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 56,
+      "text": "入众妙门",
+      "audio": "seg5",
+      "t0": 107.94,
+      "t1": 108.91,
+      "char_t0": [
+        107.94,
+        108.18,
+        108.42,
+        108.67
+      ],
+      "ref_pitch_hz": 150.7,
+      "ref_pitch_note": "D3",
+      "voiced_frac": 0.65,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 57,
+      "text": "自然解悟",
+      "audio": "seg5",
+      "t0": 108.91,
+      "t1": 109.89,
+      "char_t0": [
+        108.91,
+        109.16,
+        109.4,
+        109.64
+      ],
+      "ref_pitch_hz": 175.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 58,
+      "text": "离诸疑罔",
+      "audio": "seg5",
+      "t0": 109.89,
+      "t1": 110.86,
+      "char_t0": [
+        109.89,
+        110.13,
+        110.38,
+        110.62
+      ],
+      "ref_pitch_hz": 167.7,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 59,
+      "text": "不著空见",
+      "audio": "seg5",
+      "t0": 110.86,
+      "t1": 111.84,
+      "char_t0": [
+        110.86,
+        111.11,
+        111.35,
+        111.59
+      ],
+      "ref_pitch_hz": 151.5,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.947,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 60,
+      "text": "清静六根",
+      "audio": "seg5",
+      "t0": 111.84,
+      "t1": 112.82,
+      "char_t0": [
+        111.84,
+        112.09,
+        112.33,
+        112.57
+      ],
+      "ref_pitch_hz": 175.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 61,
+      "text": "断诸邪障",
+      "audio": "seg5",
+      "t0": 112.82,
+      "t1": 113.8,
+      "char_t0": [
+        112.82,
+        113.06,
+        113.31,
+        113.55
+      ],
+      "ref_pitch_hz": 156.0,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 62,
+      "text": "天尊为汝",
+      "audio": "seg5",
+      "t0": 113.8,
+      "t1": 114.77,
+      "char_t0": [
+        113.8,
+        114.04,
+        114.28,
+        114.53
+      ],
+      "ref_pitch_hz": 214.2,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 63,
+      "text": "说是妙经",
+      "audio": "seg5",
+      "t0": 114.77,
+      "t1": 115.75,
+      "char_t0": [
+        114.77,
+        115.02,
+        115.26,
+        115.5
+      ],
+      "ref_pitch_hz": 175.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 64,
+      "text": "名曰护命",
+      "audio": "seg5",
+      "t0": 115.75,
+      "t1": 116.72,
+      "char_t0": [
+        115.75,
+        115.99,
+        116.23,
+        116.48
+      ],
+      "ref_pitch_hz": 161.1,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.75,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 65,
+      "text": "济度众生",
+      "audio": "seg5",
+      "t0": 116.72,
+      "t1": 117.7,
+      "char_t0": [
+        116.72,
+        116.97,
+        117.21,
+        117.45
+      ],
+      "ref_pitch_hz": 207.5,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.895,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 66,
+      "text": "传教世间",
+      "audio": "seg5",
+      "t0": 117.7,
+      "t1": 119.07,
+      "char_t0": [
+        117.7,
+        118.04,
+        118.38,
+        118.73
+      ],
+      "ref_pitch_hz": 174.4,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 67,
+      "text": "流通读诵",
+      "audio": "seg5",
+      "t0": 119.07,
+      "t1": 120.44,
+      "char_t0": [
+        119.07,
+        119.41,
+        119.75,
+        120.1
+      ],
+      "ref_pitch_hz": 172.2,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.963,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 68,
+      "text": "即有飞天神王",
+      "audio": "seg5",
+      "t0": 120.44,
+      "t1": 122.49,
+      "char_t0": [
+        120.44,
+        120.78,
+        121.12,
+        121.47,
+        121.81,
+        122.15
+      ],
+      "ref_pitch_hz": 175.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 69,
+      "text": "破邪金刚",
+      "audio": "seg5",
+      "t0": 122.49,
+      "t1": 123.56,
+      "char_t0": [
+        122.49,
+        122.76,
+        123.03,
+        123.29
+      ],
+      "ref_pitch_hz": 196.6,
+      "ref_pitch_note": "G3",
+      "voiced_frac": 1.0,
+      "align": "interp"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 70,
+      "text": "护法灵童",
+      "audio": "seg5",
+      "t0": 123.56,
+      "t1": 124.2,
+      "char_t0": [
+        123.56,
+        123.6,
+        123.64,
+        123.88
+      ],
+      "ref_pitch_hz": 210.8,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 71,
+      "text": "救苦真人",
+      "audio": "seg5",
+      "t0": 124.2,
+      "t1": 125.48,
+      "char_t0": [
+        124.2,
+        124.52,
+        124.84,
+        125.16
+      ],
+      "ref_pitch_hz": 158.9,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 72,
+      "text": "金精猛兽",
+      "audio": "seg5",
+      "t0": 125.48,
+      "t1": 126.76,
+      "char_t0": [
+        125.48,
+        125.8,
+        126.2,
+        126.44
+      ],
+      "ref_pitch_hz": 213.0,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 73,
+      "text": "各百亿万众",
+      "audio": "seg5",
+      "t0": 126.76,
+      "t1": 128.76,
+      "char_t0": [
+        126.76,
+        127.08,
+        127.4,
+        127.72,
+        128.04
+      ],
+      "ref_pitch_hz": 214.2,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 74,
+      "text": "俱侍卫是经",
+      "audio": "seg5",
+      "t0": 128.76,
+      "t1": 131.08,
+      "char_t0": [
+        128.76,
+        129.0,
+        129.48,
+        129.72,
+        130.12
+      ],
+      "ref_pitch_hz": 154.7,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.826,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 75,
+      "text": "随所拥护",
+      "audio": "seg5",
+      "t0": 131.08,
+      "t1": 132.12,
+      "char_t0": [
+        131.08,
+        131.16,
+        131.48,
+        131.8
+      ],
+      "ref_pitch_hz": 177.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 76,
+      "text": "捍厄扶衰",
+      "audio": "seg5",
+      "t0": 132.12,
+      "t1": 133.48,
+      "char_t0": [
+        132.12,
+        132.44,
+        132.76,
+        133.08
+      ],
+      "ref_pitch_hz": 158.3,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.963,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 77,
+      "text": "度一切众生",
+      "audio": "seg5",
+      "t0": 133.48,
+      "t1": 135.48,
+      "char_t0": [
+        133.48,
+        133.8,
+        134.12,
+        134.44,
+        134.76
+      ],
+      "ref_pitch_hz": 214.6,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 78,
+      "text": "离诸染着",
+      "audio": "seg5",
+      "t0": 135.48,
+      "t1": 136.92,
+      "char_t0": [
+        135.48,
+        135.8,
+        136.12,
+        136.44
+      ],
+      "ref_pitch_hz": 162.0,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.897,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 79,
+      "text": "尔时",
+      "audio": "seg5",
+      "t0": 136.92,
+      "t1": 137.58,
+      "char_t0": [
+        136.92,
+        137.16
+      ],
+      "ref_pitch_hz": 171.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 80,
+      "text": "天尊即说偈曰",
+      "audio": "seg5",
+      "t0": 137.58,
+      "t1": 139.5,
+      "char_t0": [
+        137.58,
+        137.9,
+        138.22,
+        138.54,
+        138.86,
+        139.26
+      ],
+      "ref_pitch_hz": 172.1,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 81,
+      "text": "视不见我",
+      "audio": "seg5",
+      "t0": 139.5,
+      "t1": 140.94,
+      "char_t0": [
+        139.5,
+        139.9,
+        140.22,
+        140.62
+      ],
+      "ref_pitch_hz": 217.9,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 82,
+      "text": "听不得闻",
+      "audio": "seg5",
+      "t0": 140.94,
+      "t1": 142.38,
+      "char_t0": [
+        140.94,
+        141.26,
+        141.66,
+        141.9
+      ],
+      "ref_pitch_hz": 161.9,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.862,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 83,
+      "text": "离种种边",
+      "audio": "seg5",
+      "t0": 142.38,
+      "t1": 143.66,
+      "char_t0": [
+        142.38,
+        142.7,
+        143.02,
+        143.34
+      ],
+      "ref_pitch_hz": 175.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.962,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 84,
+      "text": "名为妙道",
+      "audio": "seg5",
+      "t0": 143.66,
+      "t1": 145.11,
+      "char_t0": [
+        143.66,
+        144.06,
+        144.38,
+        144.7
+      ],
+      "ref_pitch_hz": 156.9,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.966,
+      "align": "aligned"
+    },
+    {
+      "section": "shengxuan",
+      "section_name": "升玄消灾护命妙经",
+      "line_idx": 85,
+      "text": "太上洞玄灵宝升玄消灾护命妙经",
+      "audio": "seg5",
+      "t0": 145.11,
+      "t1": 150.2,
+      "char_t0": [
+        145.11,
+        145.43,
+        145.75,
+        146.07,
+        146.39,
+        146.79,
+        147.11,
+        147.35,
+        147.75,
+        148.07,
+        148.47,
+        148.79,
+        149.11,
+        149.43
+      ],
+      "ref_pitch_hz": 173.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.99,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 0,
+      "text": "太上灵宝天尊说禳灾度厄真经",
+      "audio": "seg6",
+      "t0": 0.51,
+      "t1": 5.31,
+      "char_t0": [
+        0.51,
+        0.99,
+        1.31,
+        1.63,
+        1.95,
+        2.27,
+        2.59,
+        3.31,
+        3.63,
+        3.95,
+        4.27,
+        4.59,
+        4.91
+      ],
+      "ref_pitch_hz": 186.4,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.979,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 1,
+      "text": "尔时天尊在禅黎国土",
+      "audio": "seg6",
+      "t0": 5.31,
+      "t1": 8.59,
+      "char_t0": [
+        5.31,
+        5.63,
+        5.95,
+        6.27,
+        6.59,
+        6.99,
+        7.31,
+        7.55,
+        7.95
+      ],
+      "ref_pitch_hz": 213.6,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 2,
+      "text": "与大道真仙",
+      "audio": "seg6",
+      "t0": 8.59,
+      "t1": 10.59,
+      "char_t0": [
+        8.59,
+        8.91,
+        9.31,
+        9.55,
+        9.87
+      ],
+      "ref_pitch_hz": 156.5,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.825,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 3,
+      "text": "万万大千神",
+      "audio": "seg6",
+      "t0": 10.59,
+      "t1": 12.59,
+      "char_t0": [
+        10.59,
+        10.91,
+        11.31,
+        11.55,
+        11.95
+      ],
+      "ref_pitch_hz": 179.9,
+      "ref_pitch_note": "F#3",
+      "voiced_frac": 0.95,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 4,
+      "text": "诸天尊及诸天龙鬼神",
+      "audio": "seg6",
+      "t0": 12.59,
+      "t1": 15.91,
+      "char_t0": [
+        12.59,
+        12.91,
+        13.23,
+        13.95,
+        14.27,
+        14.59,
+        14.75,
+        15.23,
+        15.55
+      ],
+      "ref_pitch_hz": 176.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.985,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 5,
+      "text": "尽来集会",
+      "audio": "seg6",
+      "t0": 15.91,
+      "t1": 17.19,
+      "char_t0": [
+        15.91,
+        16.23,
+        16.55,
+        16.87
+      ],
+      "ref_pitch_hz": 177.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 6,
+      "text": "受吾约束",
+      "audio": "seg6",
+      "t0": 17.19,
+      "t1": 18.55,
+      "char_t0": [
+        17.19,
+        17.91,
+        18.03,
+        18.15
+      ],
+      "ref_pitch_hz": 216.3,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 0.963,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 7,
+      "text": "世间若有善男子",
+      "audio": "seg6",
+      "t0": 18.55,
+      "t1": 21.19,
+      "char_t0": [
+        18.55,
+        18.87,
+        19.19,
+        19.51,
+        19.83,
+        20.23,
+        20.47
+      ],
+      "ref_pitch_hz": 215.3,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 0.962,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 8,
+      "text": "善女人",
+      "audio": "seg6",
+      "t0": 21.19,
+      "t1": 22.55,
+      "char_t0": [
+        21.19,
+        21.51,
+        21.83
+      ],
+      "ref_pitch_hz": 157.7,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.778,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 9,
+      "text": "或有年灾月厄",
+      "audio": "seg6",
+      "t0": 22.55,
+      "t1": 25.02,
+      "char_t0": [
+        22.55,
+        22.95,
+        23.19,
+        23.59,
+        23.91,
+        24.71
+      ],
+      "ref_pitch_hz": 176.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.96,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 10,
+      "text": "游城赤鼠之厄",
+      "audio": "seg6",
+      "t0": 25.02,
+      "t1": 26.55,
+      "char_t0": [
+        25.02,
+        25.27,
+        25.43,
+        25.59,
+        25.98,
+        26.23
+      ],
+      "ref_pitch_hz": 166.3,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 11,
+      "text": "天罗地网之厄",
+      "audio": "seg6",
+      "t0": 26.55,
+      "t1": 28.62,
+      "char_t0": [
+        26.55,
+        26.95,
+        27.27,
+        27.59,
+        27.98,
+        28.23
+      ],
+      "ref_pitch_hz": 215.5,
+      "ref_pitch_note": "A3",
+      "voiced_frac": 0.976,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 12,
+      "text": "命穷算尽之厄",
+      "audio": "seg6",
+      "t0": 28.62,
+      "t1": 30.7,
+      "char_t0": [
+        28.62,
+        28.95,
+        29.27,
+        29.59,
+        29.98,
+        30.3
+      ],
+      "ref_pitch_hz": 160.5,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.878,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 13,
+      "text": "疾病缠绵之厄",
+      "audio": "seg6",
+      "t0": 30.7,
+      "t1": 32.78,
+      "char_t0": [
+        30.7,
+        31.11,
+        31.43,
+        31.66,
+        32.15,
+        32.47
+      ],
+      "ref_pitch_hz": 176.3,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.929,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 14,
+      "text": "落水波涛之厄",
+      "audio": "seg6",
+      "t0": 32.78,
+      "t1": 36.22,
+      "char_t0": [
+        32.78,
+        33.1,
+        33.51,
+        33.83,
+        34.15,
+        34.55
+      ],
+      "ref_pitch_hz": 177.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.87,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 15,
+      "text": "虎狼蚖蛇之厄",
+      "audio": "seg6",
+      "t0": 36.22,
+      "t1": 37.26,
+      "char_t0": [
+        36.22,
+        36.28,
+        36.41,
+        36.54,
+        36.86,
+        37.25
+      ],
+      "ref_pitch_hz": 175.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.952,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 16,
+      "text": "水火盗贼刀兵生产之厄",
+      "audio": "seg6",
+      "t0": 37.26,
+      "t1": 40.22,
+      "char_t0": [
+        37.26,
+        37.42,
+        37.58,
+        37.9,
+        38.22,
+        38.54,
+        38.86,
+        39.26,
+        39.58,
+        39.9
+      ],
+      "ref_pitch_hz": 161.8,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.966,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 17,
+      "text": "山林树木社稷之厄",
+      "audio": "seg6",
+      "t0": 40.22,
+      "t1": 42.86,
+      "char_t0": [
+        40.22,
+        40.62,
+        40.94,
+        41.5,
+        41.7,
+        41.9,
+        42.22,
+        42.54
+      ],
+      "ref_pitch_hz": 176.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.981,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 18,
+      "text": "土石桥梁之厄",
+      "audio": "seg6",
+      "t0": 42.86,
+      "t1": 45.18,
+      "char_t0": [
+        42.86,
+        43.18,
+        43.58,
+        43.98,
+        44.3,
+        44.62
+      ],
+      "ref_pitch_hz": 163.5,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.783,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 19,
+      "text": "毒药咒诅之厄",
+      "audio": "seg6",
+      "t0": 45.18,
+      "t1": 49.49,
+      "char_t0": [
+        45.18,
+        45.5,
+        45.82,
+        46.22,
+        46.46,
+        46.78
+      ],
+      "ref_pitch_hz": 179.3,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.988,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 20,
+      "text": "惟愿今对玉皇天尊",
+      "audio": "seg6",
+      "t0": 49.49,
+      "t1": 50.53,
+      "char_t0": [
+        49.49,
+        49.53,
+        49.57,
+        49.98,
+        50.16,
+        50.35,
+        50.51,
+        50.52
+      ],
+      "ref_pitch_hz": 159.9,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 21,
+      "text": "大道真圣",
+      "audio": "seg6",
+      "t0": 50.53,
+      "t1": 51.17,
+      "char_t0": [
+        50.53,
+        50.64,
+        50.74,
+        50.85
+      ],
+      "ref_pitch_hz": 175.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 22,
+      "text": "忏悔解禳",
+      "audio": "seg6",
+      "t0": 51.17,
+      "t1": 52.69,
+      "char_t0": [
+        51.17,
+        51.49,
+        51.81,
+        52.21
+      ],
+      "ref_pitch_hz": 158.8,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.8,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 23,
+      "text": "度脱身中灾厄",
+      "audio": "seg6",
+      "t0": 52.69,
+      "t1": 54.61,
+      "char_t0": [
+        52.69,
+        53.01,
+        53.25,
+        53.65,
+        53.97,
+        54.29
+      ],
+      "ref_pitch_hz": 212.8,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 24,
+      "text": "一一解散",
+      "audio": "seg6",
+      "t0": 54.61,
+      "t1": 58.9,
+      "char_t0": [
+        54.61,
+        55.25,
+        55.41,
+        55.57
+      ],
+      "ref_pitch_hz": 176.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.965,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 25,
+      "text": "勿为留难",
+      "audio": "seg6",
+      "t0": 58.9,
+      "t1": 60.02,
+      "char_t0": [
+        58.9,
+        59.38,
+        59.62,
+        60.01
+      ],
+      "ref_pitch_hz": 173.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 26,
+      "text": "敕诸天神王",
+      "audio": "seg6",
+      "t0": 60.02,
+      "t1": 60.34,
+      "char_t0": [
+        60.02,
+        60.1,
+        60.18,
+        60.26,
+        60.33
+      ],
+      "ref_pitch_hz": 154.2,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.833,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 27,
+      "text": "并降圣力道力",
+      "audio": "seg6",
+      "t0": 60.34,
+      "t1": 61.46,
+      "char_t0": [
+        60.34,
+        60.42,
+        60.5,
+        60.58,
+        60.66,
+        60.98
+      ],
+      "ref_pitch_hz": 157.2,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.739,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 28,
+      "text": "承斯经力恩力",
+      "audio": "seg6",
+      "t0": 61.46,
+      "t1": 63.38,
+      "char_t0": [
+        61.46,
+        61.7,
+        62.1,
+        62.42,
+        62.82,
+        63.06
+      ],
+      "ref_pitch_hz": 175.2,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 29,
+      "text": "卫护弟子",
+      "audio": "seg6",
+      "t0": 63.38,
+      "t1": 67.0,
+      "char_t0": [
+        63.38,
+        63.7,
+        64.02,
+        64.34
+      ],
+      "ref_pitch_hz": 213.6,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.958,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 30,
+      "text": "受持念诵此经已后",
+      "audio": "seg6",
+      "t0": 67.0,
+      "t1": 69.08,
+      "char_t0": [
+        67.0,
+        67.32,
+        67.48,
+        67.72,
+        68.76,
+        68.84,
+        68.92,
+        69.07
+      ],
+      "ref_pitch_hz": 212.8,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.976,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 31,
+      "text": "解禳阳九百六之灾",
+      "audio": "seg6",
+      "t0": 69.08,
+      "t1": 70.76,
+      "char_t0": [
+        69.08,
+        69.14,
+        69.21,
+        69.27,
+        69.34,
+        69.4,
+        69.8,
+        70.12
+      ],
+      "ref_pitch_hz": 153.7,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.794,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 32,
+      "text": "三衰八难",
+      "audio": "seg6",
+      "t0": 70.76,
+      "t1": 72.12,
+      "char_t0": [
+        70.76,
+        71.08,
+        71.48,
+        71.8
+      ],
+      "ref_pitch_hz": 173.4,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.889,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 33,
+      "text": "九横五苦之厄",
+      "audio": "seg6",
+      "t0": 72.12,
+      "t1": 74.12,
+      "char_t0": [
+        72.12,
+        72.52,
+        72.84,
+        73.16,
+        73.48,
+        73.8
+      ],
+      "ref_pitch_hz": 154.8,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 34,
+      "text": "如求如愿",
+      "audio": "seg6",
+      "t0": 74.12,
+      "t1": 76.88,
+      "char_t0": [
+        74.12,
+        74.44,
+        74.84,
+        75.08
+      ],
+      "ref_pitch_hz": 176.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.909,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 35,
+      "text": "所履平安",
+      "audio": "seg6",
+      "t0": 76.88,
+      "t1": 78.24,
+      "char_t0": [
+        76.88,
+        77.28,
+        77.52,
+        77.92
+      ],
+      "ref_pitch_hz": 173.2,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.926,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 36,
+      "text": "出入行藏",
+      "audio": "seg6",
+      "t0": 78.24,
+      "t1": 78.56,
+      "char_t0": [
+        78.24,
+        78.53,
+        78.54,
+        78.55
+      ],
+      "ref_pitch_hz": 153.8,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.857,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 37,
+      "text": "所求利益",
+      "audio": "seg6",
+      "t0": 78.56,
+      "t1": 79.6,
+      "char_t0": [
+        78.56,
+        78.76,
+        78.96,
+        79.52
+      ],
+      "ref_pitch_hz": 156.2,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 38,
+      "text": "所愿遂心",
+      "audio": "seg6",
+      "t0": 79.6,
+      "t1": 80.96,
+      "char_t0": [
+        79.6,
+        79.92,
+        80.24,
+        80.56
+      ],
+      "ref_pitch_hz": 211.3,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.929,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 39,
+      "text": "于是众等",
+      "audio": "seg6",
+      "t0": 80.96,
+      "t1": 83.2,
+      "char_t0": [
+        80.96,
+        81.28,
+        81.6,
+        81.92
+      ],
+      "ref_pitch_hz": 165.9,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.841,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 40,
+      "text": "闻说此经",
+      "audio": "seg6",
+      "t0": 83.2,
+      "t1": 83.68,
+      "char_t0": [
+        83.2,
+        83.28,
+        83.36,
+        83.52
+      ],
+      "ref_pitch_hz": 173.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 41,
+      "text": "皆大欢喜",
+      "audio": "seg6",
+      "t0": 83.68,
+      "t1": 85.04,
+      "char_t0": [
+        83.68,
+        84.0,
+        84.4,
+        84.72
+      ],
+      "ref_pitch_hz": 162.2,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.963,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 42,
+      "text": "信受奉行",
+      "audio": "seg6",
+      "t0": 85.04,
+      "t1": 86.4,
+      "char_t0": [
+        85.04,
+        85.36,
+        85.68,
+        86.0
+      ],
+      "ref_pitch_hz": 156.4,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.963,
+      "align": "aligned"
+    },
+    {
+      "section": "rangzai",
+      "section_name": "禳灾度厄真经",
+      "line_idx": 43,
+      "text": "太上灵宝天尊说禳灾度厄真经",
+      "audio": "seg6",
+      "t0": 86.4,
+      "t1": 91.6,
+      "char_t0": [
+        86.4,
+        86.72,
+        87.12,
+        87.44,
+        87.76,
+        88.08,
+        88.4,
+        88.72,
+        89.12,
+        89.84,
+        90.16,
+        90.48,
+        90.8
+      ],
+      "ref_pitch_hz": 207.6,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.981,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 0,
+      "text": "无上玉皇心印妙经",
+      "audio": "seg7",
+      "t0": 0.64,
+      "t1": 3.28,
+      "char_t0": [
+        0.64,
+        0.88,
+        1.2,
+        1.52,
+        1.84,
+        2.24,
+        2.56,
+        2.96
+      ],
+      "ref_pitch_hz": 170.2,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.962,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 1,
+      "text": "上药三品",
+      "audio": "seg7",
+      "t0": 3.28,
+      "t1": 4.64,
+      "char_t0": [
+        3.28,
+        3.6,
+        3.92,
+        4.32
+      ],
+      "ref_pitch_hz": 212.3,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.926,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 2,
+      "text": "神与气精",
+      "audio": "seg7",
+      "t0": 4.64,
+      "t1": 6.0,
+      "char_t0": [
+        4.64,
+        4.96,
+        5.28,
+        5.68
+      ],
+      "ref_pitch_hz": 152.6,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.852,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 3,
+      "text": "恍恍惚惚",
+      "audio": "seg7",
+      "t0": 6.0,
+      "t1": 7.44,
+      "char_t0": [
+        6.0,
+        6.4,
+        6.72,
+        7.04
+      ],
+      "ref_pitch_hz": 174.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.966,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 4,
+      "text": "杳杳冥冥",
+      "audio": "seg7",
+      "t0": 7.44,
+      "t1": 8.81,
+      "char_t0": [
+        7.44,
+        7.76,
+        8.08,
+        8.32
+      ],
+      "ref_pitch_hz": 153.3,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.786,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 5,
+      "text": "存无守有",
+      "audio": "seg7",
+      "t0": 8.81,
+      "t1": 10.17,
+      "char_t0": [
+        8.81,
+        9.13,
+        9.45,
+        9.85
+      ],
+      "ref_pitch_hz": 210.9,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.926,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 6,
+      "text": "顷刻而成",
+      "audio": "seg7",
+      "t0": 10.17,
+      "t1": 11.53,
+      "char_t0": [
+        10.17,
+        10.49,
+        10.89,
+        11.13
+      ],
+      "ref_pitch_hz": 159.2,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.926,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 7,
+      "text": "回风混合",
+      "audio": "seg7",
+      "t0": 11.53,
+      "t1": 12.89,
+      "char_t0": [
+        11.53,
+        11.85,
+        12.25,
+        12.49
+      ],
+      "ref_pitch_hz": 175.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 8,
+      "text": "百日功灵",
+      "audio": "seg7",
+      "t0": 12.89,
+      "t1": 14.25,
+      "char_t0": [
+        12.89,
+        13.21,
+        13.53,
+        13.85
+      ],
+      "ref_pitch_hz": 156.5,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.852,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 9,
+      "text": "默朝上帝",
+      "audio": "seg7",
+      "t0": 14.25,
+      "t1": 15.81,
+      "char_t0": [
+        14.25,
+        14.57,
+        14.97,
+        15.29
+      ],
+      "ref_pitch_hz": 200.9,
+      "ref_pitch_note": "G3",
+      "voiced_frac": 0.875,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 10,
+      "text": "一纪飞升",
+      "audio": "seg7",
+      "t0": 15.81,
+      "t1": 16.93,
+      "char_t0": [
+        15.81,
+        15.97,
+        16.29,
+        16.61
+      ],
+      "ref_pitch_hz": 155.7,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.955,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 11,
+      "text": "知者易悟",
+      "audio": "seg7",
+      "t0": 16.93,
+      "t1": 18.21,
+      "char_t0": [
+        16.93,
+        17.25,
+        17.65,
+        17.89
+      ],
+      "ref_pitch_hz": 174.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 12,
+      "text": "昧者难行",
+      "audio": "seg7",
+      "t0": 18.21,
+      "t1": 19.73,
+      "char_t0": [
+        18.21,
+        18.61,
+        18.93,
+        19.25
+      ],
+      "ref_pitch_hz": 157.7,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.733,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 13,
+      "text": "履践天光",
+      "audio": "seg7",
+      "t0": 19.73,
+      "t1": 21.01,
+      "char_t0": [
+        19.73,
+        19.97,
+        20.37,
+        20.69
+      ],
+      "ref_pitch_hz": 206.9,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 14,
+      "text": "呼吸育清",
+      "audio": "seg7",
+      "t0": 21.01,
+      "t1": 22.82,
+      "char_t0": [
+        21.01,
+        21.33,
+        21.73,
+        22.05
+      ],
+      "ref_pitch_hz": 158.6,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.944,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 15,
+      "text": "出玄入牝",
+      "audio": "seg7",
+      "t0": 22.82,
+      "t1": 23.7,
+      "char_t0": [
+        22.82,
+        22.94,
+        23.05,
+        23.38
+      ],
+      "ref_pitch_hz": 174.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 16,
+      "text": "若亡若存",
+      "audio": "seg7",
+      "t0": 23.7,
+      "t1": 25.05,
+      "char_t0": [
+        23.7,
+        24.09,
+        24.41,
+        24.66
+      ],
+      "ref_pitch_hz": 156.4,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.926,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 17,
+      "text": "绵绵不绝",
+      "audio": "seg7",
+      "t0": 25.05,
+      "t1": 26.41,
+      "char_t0": [
+        25.05,
+        25.38,
+        25.77,
+        26.02
+      ],
+      "ref_pitch_hz": 208.5,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 18,
+      "text": "固蒂深根",
+      "audio": "seg7",
+      "t0": 26.41,
+      "t1": 27.86,
+      "char_t0": [
+        26.41,
+        26.82,
+        27.14,
+        27.45
+      ],
+      "ref_pitch_hz": 155.3,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.759,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 19,
+      "text": "人各有精",
+      "audio": "seg7",
+      "t0": 27.86,
+      "t1": 29.9,
+      "char_t0": [
+        27.86,
+        28.25,
+        28.57,
+        28.82
+      ],
+      "ref_pitch_hz": 172.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.925,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 20,
+      "text": "精合其神",
+      "audio": "seg7",
+      "t0": 29.9,
+      "t1": 30.94,
+      "char_t0": [
+        29.9,
+        30.22,
+        30.42,
+        30.62
+      ],
+      "ref_pitch_hz": 150.5,
+      "ref_pitch_note": "D3",
+      "voiced_frac": 0.714,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 21,
+      "text": "神合其炁",
+      "audio": "seg7",
+      "t0": 30.94,
+      "t1": 32.3,
+      "char_t0": [
+        30.94,
+        31.02,
+        31.26,
+        31.9
+      ],
+      "ref_pitch_hz": 209.7,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.889,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 22,
+      "text": "炁合体真",
+      "audio": "seg7",
+      "t0": 32.3,
+      "t1": 33.34,
+      "char_t0": [
+        32.3,
+        32.7,
+        32.82,
+        32.94
+      ],
+      "ref_pitch_hz": 156.5,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.952,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 23,
+      "text": "不得其真",
+      "audio": "seg7",
+      "t0": 33.34,
+      "t1": 34.62,
+      "char_t0": [
+        33.34,
+        33.66,
+        33.98,
+        34.3
+      ],
+      "ref_pitch_hz": 174.1,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.962,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 24,
+      "text": "皆是强名",
+      "audio": "seg7",
+      "t0": 34.62,
+      "t1": 36.79,
+      "char_t0": [
+        34.62,
+        34.94,
+        35.34,
+        35.66
+      ],
+      "ref_pitch_hz": 172.1,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.791,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 25,
+      "text": "神能入石",
+      "audio": "seg7",
+      "t0": 36.79,
+      "t1": 38.07,
+      "char_t0": [
+        36.79,
+        37.75,
+        38.05,
+        38.06
+      ],
+      "ref_pitch_hz": 176.9,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.923,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 26,
+      "text": "神能飞形",
+      "audio": "seg7",
+      "t0": 38.07,
+      "t1": 38.71,
+      "char_t0": [
+        38.07,
+        38.15,
+        38.23,
+        38.31
+      ],
+      "ref_pitch_hz": 148.1,
+      "ref_pitch_note": "D3",
+      "voiced_frac": 0.923,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 27,
+      "text": "入水不溺",
+      "audio": "seg7",
+      "t0": 38.71,
+      "t1": 39.99,
+      "char_t0": [
+        38.71,
+        39.03,
+        39.43,
+        39.75
+      ],
+      "ref_pitch_hz": 171.5,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 28,
+      "text": "入火不焚",
+      "audio": "seg7",
+      "t0": 39.99,
+      "t1": 41.43,
+      "char_t0": [
+        39.99,
+        40.39,
+        40.71,
+        41.03
+      ],
+      "ref_pitch_hz": 155.6,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.828,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 29,
+      "text": "神依形生",
+      "audio": "seg7",
+      "t0": 41.43,
+      "t1": 43.76,
+      "char_t0": [
+        41.43,
+        41.83,
+        42.15,
+        42.39
+      ],
+      "ref_pitch_hz": 178.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.872,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 30,
+      "text": "精依气盈",
+      "audio": "seg7",
+      "t0": 43.76,
+      "t1": 44.16,
+      "char_t0": [
+        43.76,
+        44.13,
+        44.14,
+        44.15
+      ],
+      "ref_pitch_hz": 137.3,
+      "ref_pitch_note": "C#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 31,
+      "text": "不凋不残",
+      "audio": "seg7",
+      "t0": 44.16,
+      "t1": 45.52,
+      "char_t0": [
+        44.16,
+        44.56,
+        44.88,
+        45.2
+      ],
+      "ref_pitch_hz": 172.6,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 32,
+      "text": "松柏青青",
+      "audio": "seg7",
+      "t0": 45.52,
+      "t1": 46.96,
+      "char_t0": [
+        45.52,
+        45.92,
+        46.24,
+        46.48
+      ],
+      "ref_pitch_hz": 151.5,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.759,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 33,
+      "text": "三品一理",
+      "audio": "seg7",
+      "t0": 46.96,
+      "t1": 48.32,
+      "char_t0": [
+        46.96,
+        47.28,
+        47.68,
+        48.24
+      ],
+      "ref_pitch_hz": 211.9,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.963,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 34,
+      "text": "妙不可听",
+      "audio": "seg7",
+      "t0": 48.32,
+      "t1": 51.03,
+      "char_t0": [
+        48.32,
+        48.64,
+        48.96,
+        49.28
+      ],
+      "ref_pitch_hz": 172.0,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.963,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 35,
+      "text": "其聚则有",
+      "audio": "seg7",
+      "t0": 51.03,
+      "t1": 52.42,
+      "char_t0": [
+        51.03,
+        51.38,
+        51.73,
+        52.07
+      ],
+      "ref_pitch_hz": 156.8,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.786,
+      "align": "interp"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 36,
+      "text": "其散则零",
+      "audio": "seg7",
+      "t0": 52.42,
+      "t1": 53.82,
+      "char_t0": [
+        52.42,
+        52.77,
+        53.12,
+        53.47
+      ],
+      "ref_pitch_hz": 208.9,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.857,
+      "align": "interp"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 37,
+      "text": "七窍相通",
+      "audio": "seg7",
+      "t0": 53.82,
+      "t1": 55.21,
+      "char_t0": [
+        53.82,
+        54.17,
+        54.52,
+        54.86
+      ],
+      "ref_pitch_hz": 155.4,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.964,
+      "align": "interp"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 38,
+      "text": "窍窍光明",
+      "audio": "seg7",
+      "t0": 55.21,
+      "t1": 56.61,
+      "char_t0": [
+        55.21,
+        55.56,
+        55.91,
+        56.26
+      ],
+      "ref_pitch_hz": 172.7,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.929,
+      "align": "interp"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 39,
+      "text": "圣日圣月",
+      "audio": "seg7",
+      "t0": 56.61,
+      "t1": 57.7,
+      "char_t0": [
+        56.61,
+        56.88,
+        57.16,
+        57.43
+      ],
+      "ref_pitch_hz": 153.9,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.952,
+      "align": "interp"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 40,
+      "text": "照耀金庭",
+      "audio": "seg7",
+      "t0": 57.7,
+      "t1": 58.21,
+      "char_t0": [
+        57.7,
+        57.79,
+        57.87,
+        57.96
+      ],
+      "ref_pitch_hz": 137.6,
+      "ref_pitch_note": "C#3",
+      "voiced_frac": 0.364,
+      "align": "aligned",
+      "pitch_flag": "low_voiced"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 41,
+      "text": "一得永得",
+      "audio": "seg7",
+      "t0": 58.21,
+      "t1": 59.3,
+      "char_t0": [
+        58.21,
+        58.34,
+        58.66,
+        58.98
+      ],
+      "ref_pitch_hz": 209.3,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 42,
+      "text": "自然身轻",
+      "audio": "seg7",
+      "t0": 59.3,
+      "t1": 60.66,
+      "char_t0": [
+        59.3,
+        59.62,
+        60.02,
+        60.26
+      ],
+      "ref_pitch_hz": 155.9,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.929,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 43,
+      "text": "太和充溢",
+      "audio": "seg7",
+      "t0": 60.66,
+      "t1": 62.02,
+      "char_t0": [
+        60.66,
+        61.06,
+        61.38,
+        61.7
+      ],
+      "ref_pitch_hz": 173.1,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.963,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 44,
+      "text": "骨散寒琼",
+      "audio": "seg7",
+      "t0": 62.02,
+      "t1": 64.2,
+      "char_t0": [
+        62.02,
+        62.34,
+        62.74,
+        62.98
+      ],
+      "ref_pitch_hz": 169.3,
+      "ref_pitch_note": "E3",
+      "voiced_frac": 0.791,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 45,
+      "text": "得丹则灵",
+      "audio": "seg7",
+      "t0": 64.2,
+      "t1": 64.84,
+      "char_t0": [
+        64.2,
+        64.31,
+        64.41,
+        64.52
+      ],
+      "ref_pitch_hz": 206.7,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 46,
+      "text": "不得则倾",
+      "audio": "seg7",
+      "t0": 64.84,
+      "t1": 66.2,
+      "char_t0": [
+        64.84,
+        65.16,
+        65.48,
+        65.8
+      ],
+      "ref_pitch_hz": 154.8,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.889,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 47,
+      "text": "丹在身中",
+      "audio": "seg7",
+      "t0": 66.2,
+      "t1": 67.48,
+      "char_t0": [
+        66.2,
+        66.52,
+        66.92,
+        67.24
+      ],
+      "ref_pitch_hz": 172.4,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 48,
+      "text": "非白非青",
+      "audio": "seg7",
+      "t0": 67.48,
+      "t1": 68.92,
+      "char_t0": [
+        67.48,
+        67.88,
+        68.2,
+        68.52
+      ],
+      "ref_pitch_hz": 154.0,
+      "ref_pitch_note": "D#3",
+      "voiced_frac": 0.828,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 49,
+      "text": "诵持万遍",
+      "audio": "seg7",
+      "t0": 68.92,
+      "t1": 70.7,
+      "char_t0": [
+        68.92,
+        69.24,
+        69.64,
+        69.96
+      ],
+      "ref_pitch_hz": 209.1,
+      "ref_pitch_note": "G#3",
+      "voiced_frac": 0.914,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 50,
+      "text": "妙理自明",
+      "audio": "seg7",
+      "t0": 70.7,
+      "t1": 71.66,
+      "char_t0": [
+        70.7,
+        70.78,
+        70.94,
+        71.26
+      ],
+      "ref_pitch_hz": 149.9,
+      "ref_pitch_note": "D3",
+      "voiced_frac": 1.0,
+      "align": "aligned"
+    },
+    {
+      "section": "xinyin",
+      "section_name": "玉皇心印妙经",
+      "line_idx": 51,
+      "text": "无上玉皇心印妙经",
+      "audio": "seg7",
+      "t0": 71.66,
+      "t1": 74.9,
+      "char_t0": [
+        71.66,
+        71.9,
+        72.38,
+        72.54,
+        72.94,
+        73.34,
+        73.74,
+        74.06
+      ],
+      "ref_pitch_hz": 171.8,
+      "ref_pitch_note": "F3",
+      "voiced_frac": 0.969,
       "align": "aligned"
     }
   ]
