@@ -494,6 +494,20 @@
     seg = next;
     var btns = document.querySelectorAll('#karaoke-seg-row .karaoke-seg');
     btns.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-seg') === next); });
+    /* v620：选段后播放器标题跟随所选经文（seg4-7 为新加四部经；seg1-3／全部连唱仍显示早坛功课经）。
+       段名取自对应段按钮的本地化文案（去掉“第×段 · ”前缀），不另加 i18n 键。 */
+    var headTitle = document.querySelector('#karaoke-view .karaoke-head-title');
+    if (headTitle) {
+      if (next === 'all' || next === 'seg1' || next === 'seg2' || next === 'seg3') {
+        headTitle.textContent = t('karaoke_sample_title');
+      } else {
+        var segBtn = document.querySelector('#karaoke-seg-row .karaoke-seg[data-seg="' + next + '"]');
+        var label = segBtn ? segBtn.textContent : '';
+        var dot = label.indexOf('·');
+        var segName = dot >= 0 ? label.slice(dot + 1).trim() : label.trim();
+        if (segName) headTitle.textContent = segName;
+      }
+    }
     var file = (next === 'all') ? 'seg1' : next;
     loadFile(file, opts && opts.autoplay);
   }
