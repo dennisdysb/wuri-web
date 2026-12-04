@@ -1397,6 +1397,15 @@ body.jing-immersive #jing-bookmark-fab{opacity:0;pointer-events:none;transform:t
   .tab{display:none;max-width:none;margin:0;padding:0 48px 60px}
   .tab.active{display:block}
   .view{max-width:none;margin:0;padding:0 48px 60px}
+  /* 平板：术数/强身卡片两列＋整页封顶 1500（v622）；手机不变
+     （直接 grid 在 view 上：功法卡会被 JS 拖拽排序移出包 div，包 div 方案不可用） */
+  #view-shushu,#view-gongfa{max-width:1500px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-content:start}
+  #view-shushu .appbar,#view-gongfa .appbar,#view-shushu .tab-spacer,#view-gongfa .tab-spacer{grid-column:1/-1}
+  #view-shushu .hero2,#view-gongfa .hero2{margin-bottom:0;min-height:300px}
+  #view-shushu .hero2 .h2-in,#view-gongfa .hero2 .h2-in{min-height:300px}
+  /* 平板：五页放宽（v622）；星象页保持 560 不动 */
+  #app{max-width:880px}
+  #tab-stars{max-width:560px;margin:0 auto}
   /* 首页卡片单列加宽 */
   #tab-home{max-width:800px}
   #tab-home .card{margin-bottom:20px}
