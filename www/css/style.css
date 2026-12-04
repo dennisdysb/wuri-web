@@ -1406,6 +1406,8 @@ body.jing-immersive #jing-bookmark-fab{opacity:0;pointer-events:none;transform:t
   /* 平板：五页放宽（v622）；星象页保持 560 不动 */
   #app{max-width:880px}
   #tab-stars{max-width:560px;margin:0 auto}
+  /* 平板：功法详情视频留在顶部、改小居中（v623；用户定：小一点，别太小，别占满屏） */
+  .gf-player{max-width:1000px;margin-left:auto;margin-right:auto}
   /* 首页卡片单列加宽 */
   #tab-home{max-width:800px}
   #tab-home .card{margin-bottom:20px}
