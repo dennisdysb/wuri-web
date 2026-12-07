@@ -81,7 +81,7 @@ function parseRemindTime(s) {
 
 /* 主生成函数 */
 function generateICS(opts) {
-  /* opts: { ming, anwu, baidou, chuyishiwu, shendan, gengshen, jiazi, bajie, sanyuan, wula, timings } */
+  /* opts: { ming, anwu, baidou, chuyishiwu, shendan, gengshen, jiazi, xinri, chuliu, bajie, sanyuan, wula, timings } */
   /* timings: array like ['day1', 'today', 'custom:3'] */
 
   var Lunar = window.Lunar;
@@ -147,6 +147,14 @@ function generateICS(opts) {
     /* 甲子日 */
     if (opts.jiazi && ganZhi === '甲子') {
       events.push(['甲子日 · 斋醮', '甲子日，宜斋醮。']);
+    }
+    /* 辛日 */
+    if (opts.xinri && gan === '辛') {
+      events.push(['辛日 · 天干逢辛', '辛日（' + ganZhi + '），天干逢辛。']);
+    }
+    /* 初六 */
+    if (opts.chuliu && dd === 6) {
+      events.push(['初六 · 宜斋戒', '农历' + m + '月初六，宜斋戒。']);
     }
     /* 八节 */
     if (opts.bajie && BAJIE.indexOf(jq) >= 0) {
@@ -219,13 +227,15 @@ function init() {
       shendan: !!(document.getElementById('ics-shendan') || {}).checked,
       gengshen: !!(document.getElementById('ics-gengshen') || {}).checked,
       jiazi: !!(document.getElementById('ics-jiazi') || {}).checked,
+      xinri: !!(document.getElementById('ics-xinri') || {}).checked,
+      chuliu: !!(document.getElementById('ics-chuliu') || {}).checked,
       bajie: !!(document.getElementById('ics-bajie') || {}).checked,
       sanyuan: !!(document.getElementById('ics-sanyuan') || {}).checked,
       wula: !!(document.getElementById('ics-wula') || {}).checked,
       timings: timings,
       remindTime: (document.getElementById('ics-remind-time') || {}).value || '08:00'
     };
-    var anyType = opts.ming || opts.anwu || opts.baidou || opts.chuyishiwu || opts.shendan || opts.gengshen || opts.jiazi || opts.bajie || opts.sanyuan || opts.wula;
+    var anyType = opts.ming || opts.anwu || opts.baidou || opts.chuyishiwu || opts.shendan || opts.gengshen || opts.jiazi || opts.xinri || opts.chuliu || opts.bajie || opts.sanyuan || opts.wula;
     if (!anyType) { WuriDlg.alert('请至少勾选一种提醒类型'); return; }
 
     btn.textContent = '生成中…';

@@ -18,7 +18,7 @@ var DEFAULTS = {
   baidou: { on: false },
   anwu: { on: false }, // 暗戊提醒：独立开关，默认关闭；开启时与戊日提醒同一时间、同一提醒时机发出
   advTiming: { kinds: ['today'], offsetMin: 0 }, // 进阶提醒时机
-  adv: { gengshen: false, jiazi: false, chuyishiwu: false, bajie: false, sanyuan: false, wula: false, shendan: false }
+  adv: { gengshen: false, jiazi: false, xinri: false, chuliu: false, chuyishiwu: false, bajie: false, sanyuan: false, wula: false, shendan: false }
 };
 /* 旧版配置迁移：kinds 数组（多选）/ 单选 kind / days 数组 / 最旧版数字，统一为 kinds+offsetMin */
 function normalizeKind(x, fbKinds, fbOff) {
@@ -699,8 +699,10 @@ function advTypesOf(l) {
   var g = l.getDayGan() + l.getDayZhi();
   if (g === '庚申') out.push('gengshen');
   if (g === '甲子') out.push('jiazi');
+  if (l.getDayGan() === '辛') out.push('xinri');
   var lm = l.getMonth(), ld = l.getDay(), leap = isLeapM(l);
   if (!leap && (ld === 1 || ld === 15)) out.push('chuyishiwu');
+  if (!leap && ld === 6) out.push('chuliu');
   if (BAJIE.indexOf(l.getJieQi()) >= 0) out.push('bajie');
   if (!leap && ((lm === 1 && ld === 15) || (lm === 7 && ld === 15) || (lm === 10 && ld === 15))) out.push('sanyuan');
   if (!leap && ((lm === 1 && ld === 1) || (lm === 5 && ld === 5) || (lm === 7 && ld === 7) || (lm === 10 && ld === 1) || (lm === 12 && ld === 8))) out.push('wula');
@@ -718,7 +720,7 @@ function nidMyDay(id, y, m, d) {
 }
 function nidBaidou(m, d, k) { return (80000000 + m * 100 + d) * 10 + (k || 0); }
 function nidAnwu(y, m, d, k) { return (70000000 + y * 10000 + m * 100 + d) * 10 + (k || 0); }
-var ADV_BASE = { gengshen: 1, jiazi: 2, chuyishiwu: 3, bajie: 4, sanyuan: 5, wula: 6, shendan: 7 };
+var ADV_BASE = { gengshen: 1, jiazi: 2, chuyishiwu: 3, bajie: 4, sanyuan: 5, wula: 6, shendan: 7, xinri: 8, chuliu: 9 };
 function nidAdv(k, m, d, j) { return (90000000 + ADV_BASE[k] * 2000 + m * 100 + d) * 10 + (j || 0); }
 
 /* ============ 神诞日表（农历，闰月不计；2026-10-08 扩充至61个） ============
@@ -1420,6 +1422,7 @@ function buildNotifications() {
         } else {
           label = advLabel(k);
           if (k === 'chuyishiwu') extra = tx(l.getDayInChinese());
+          if (k === 'xinri') extra = tx(l.getDayGan() + l.getDayZhi());
           if (k === 'bajie') extra = tx(l.getDayInChinese());
           if (k === 'sanyuan') extra = t('sanyuan_' + (l.getMonth() === 1 ? 'shang' : l.getMonth() === 7 ? 'zhong' : 'xia'));
           title = label + t('tab_remind');
