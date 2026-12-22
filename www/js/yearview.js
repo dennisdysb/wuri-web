@@ -43,7 +43,7 @@ var YearView = (function () {
     try { if (WC.myDaysOn) md = WC.myDaysOn(l) || []; } catch (e) {}
     return {
       wu: wu,
-      an: !wu && WC.ANWU_ZHI.indexOf(l.getDayZhi()) >= 0,
+      an: WC.isAnWuLunar(l),
       bd: WC.isBaidouDay(l),
       sd: !!WC.shendanName(l),
       md: md

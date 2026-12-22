@@ -98,12 +98,17 @@ function sameDay(a, b) { return a.y === b.y && a.m === b.m && a.d === b.d; }
 function fmtMD(o) { return o.m + '月' + o.d + '日'; }
 function lunarOf(y, m, d) { return Solar.fromYmd(y, m, d).getLunar(); }
 function isWuDay(y, m, d) { return lunarOf(y, m, d).getDayGan() === '戊'; }
-/* 暗戊日：日干非戊 且 日支 ∈ {寅,辰,巳,申,戌}（地支藏干见戊）；明戊优先判定 */
-var ANWU_ZHI = ['寅', '辰', '巳', '申', '戌'];
-function isAnWuDay(y, m, d) {
-  var l = lunarOf(y, m, d);
-  return l.getDayGan() !== '戊' && ANWU_ZHI.indexOf(l.getDayZhi()) >= 0;
+/* 暗戊日：按农历月定支，口诀「正未二戌三辰四寅五午六子七酉八申九巳十亥冬卯腊丑」
+ * （正羊二犬三在辰，四月期间不犯寅，五午六子七鸡位，八月周流又到申，
+ *  九蛇十猪十一兔，十二牛头重千斤）；日支合该月暗戊支即是（与明戊可同日，
+ * published 暗戊表照列，显示以明戊优先）；闰月随本月（getMonth 闰月为负，取绝对值）。
+ * 2026-12-22 玄钰反馈后由旧藏干法（寅辰巳申戌）改此通行口诀，与武当山道教学院等
+ * published 暗戊表逐日一致（2025/2026 全年核对，含闰六月与明暗同日）。 */
+var ANWU_ZHI_BY_MONTH = ['未', '戌', '辰', '寅', '午', '子', '酉', '申', '巳', '亥', '卯', '丑'];
+function isAnWuLunar(l) {
+  return l.getDayZhi() === ANWU_ZHI_BY_MONTH[Math.abs(l.getMonth()) - 1];
 }
+function isAnWuDay(y, m, d) { return isAnWuLunar(lunarOf(y, m, d)); }
 function gzDay(y, m, d) { var l = lunarOf(y, m, d); return l.getDayGan() + l.getDayZhi(); }
 
 /* ---------------- 原生桥（Capacitor LocalNotifications，iOS/Android 共用） ---------------- */
@@ -264,7 +269,7 @@ function renderHome() {
   } else if (an) {
     card.className = 'card status anwu';
     $('#status-title').textContent = t('status_an_title');
-    $('#status-sub').textContent = t('status_an_sub') + '（' + tf(t('anwu_why'), tx(lunar.getDayZhi())) + '）';
+    $('#status-sub').textContent = t('status_an_sub') + '（' + tf(t('anwu_why'), tx(lunar.getMonthInChinese()), tx(lunar.getDayZhi())) + '）';
   } else {
     card.className = 'card status ok';
     $('#status-title').textContent = t('status_ok_title');
@@ -380,7 +385,7 @@ function renderCalendar() {
       if (isT) cell.classList.add('today');
       if (sel.y === viewY && sel.m === viewM && sel.d === d) cell.classList.add('selected');
       var wu = l.getDayGan() === '戊';
-      var an = !wu && ANWU_ZHI.indexOf(l.getDayZhi()) >= 0;
+      var an = isAnWuLunar(l);
       var bd = isBaidouDay(l); // 拜斗日标记（初一十五另有含义时仍保留叠加）
       var sd = shendanName(l); // 神诞日标记（寿桃）
       var mds = myDaysOn(l); // 我的日子标记（彩色点）
@@ -482,7 +487,7 @@ function pentadOfSelected() {
 function renderDetail() {
   var l = lunarOf(sel.y, sel.m, sel.d);
   var wu = l.getDayGan() === '戊';
-  var an = !wu && ANWU_ZHI.indexOf(l.getDayZhi()) >= 0;
+  var an = isAnWuLunar(l);
   $('#detail-title').textContent = sel.y + '年' + sel.m + '月' + sel.d + '日 星期' + WEEK[new Date(sel.y, sel.m - 1, sel.d).getDay()];
   var dw = $('#detail-wu');
   if (wu) { dw.className = 'detail-wu'; dw.textContent = t('detail_ming'); }
@@ -1367,7 +1372,7 @@ function buildNotifications() {
       } catch (e) {}
     }
     var wu = l.getDayGan() === '戊';
-    var an = !wu && ANWU_ZHI.indexOf(l.getDayZhi()) >= 0;
+    var an = isAnWuLunar(l);
     var bd = isBaidouDay(l);
     var sd = shendanName(l);
     if (CFG.wu.on && wu) {
@@ -1879,8 +1884,9 @@ window.__wuriCal = {
   lunarOf: lunarOf,
   isWuDay: isWuDay,
   isAnWuDay: isAnWuDay,
+  isAnWuLunar: isAnWuLunar,
   gzDay: gzDay,
-  ANWU_ZHI: ANWU_ZHI,
+  ANWU_ZHI_BY_MONTH: ANWU_ZHI_BY_MONTH,
   isBaidouDay: isBaidouDay,
   shendanName: shendanName,
   myDaysOn: myDaysOn,
