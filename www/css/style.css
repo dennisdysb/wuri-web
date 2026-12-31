@@ -999,6 +999,10 @@ details.disc-foot .hint{margin-top:9px}
 .bz-r-head{margin:8px 0 12px}
 .bz-r-name{font-size:1.2rem;font-weight:700;color:var(--ink)}
 .bz-r-sub{color:var(--ink-2);font-size:.85rem;margin-top:2px}
+.bz-method-note{color:var(--ink-2);font-size:.8rem;margin:6px 2px 10px}
+.bz-jiazi-wrap{max-height:46vh;overflow-y:auto}
+.bz-jiazi td,.bz-jiazi th{text-align:center}
+.zw-star-table td,.zw-star-table th{text-align:left}
 .bz-table-wrap{overflow-x:auto;margin:0;padding-right:8px}
 .bz-table{width:100%;border-collapse:collapse;font-size:.78rem;text-align:center}
 .bz-table th,.bz-table td{border:1px solid var(--line);padding:3px 2px;vertical-align:middle}
@@ -1703,6 +1707,9 @@ body.sky-red{
 /* .ly-stage/.btn-row 是 author 层 display:flex，会盖过 hidden 属性，须显式守卫 */
 #ly-stage[hidden],#ly-shake-btns[hidden],#ly-manual[hidden]{display:none!important}
 .ly-mode-row{display:flex;justify-content:center;margin-bottom:10px}
+.ly-entry-row{display:flex;flex-direction:column;align-items:center;gap:2px;margin-bottom:10px}
+.ly-entry-hint{text-align:center}
+.ly-yong-confirm .btn{margin-left:6px}
 .ly-mode-toggle{display:inline-flex;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:3px;gap:4px}
 .ly-mode-btn{border:none;background:transparent;color:var(--ink-2);font-size:.95rem;padding:7px 22px;border-radius:999px;cursor:pointer}
 .ly-mode-btn.on{background:var(--gold);color:#fff;font-weight:700}

@@ -268,6 +268,29 @@ var Bazi = (function () {
     if (aiBtn) aiBtn.hidden = which !== 'result';
     if (which === 'history') renderHistory();
     if (which === 'input') initInputDefaults();
+    renderJiaziTable();
+  }
+
+  /* 六十甲子速查表（v626）：干支按甲子序生成，纳音取历法库年纳音
+   * （1984＝甲子年锚点逐年顺推），空亡按旬推算（旬内未到之地支）。 */
+  var _jiaziDone = false;
+  function renderJiaziTable() {
+    if (_jiaziDone) return;
+    var host = document.getElementById('bz-jiazi-table');
+    if (!host || !window.Lunar) return;
+    _jiaziDone = true;
+    var GAN = '甲乙丙丁戊己庚辛壬癸', ZHI = '子丑寅卯辰巳午未申酉戌亥';
+    var rows = '';
+    for (var i = 0; i < 60; i++) {
+      var gz = GAN[i % 10] + ZHI[i % 12];
+      var nayin = '';
+      try { nayin = window.Lunar.fromYmd(1984 + i, 6, 1).getYearNaYin(); } catch (e) {}
+      var head = i - (i % 10);
+      var xun = GAN[head % 10] + ZHI[head % 12] + '旬';
+      var kong = ZHI[(head % 12 + 10) % 12] + ZHI[(head % 12 + 11) % 12];
+      rows += '<tr><td>' + (i + 1) + '</td><td>' + gz + '</td><td>' + nayin + '</td><td>' + xun + '</td><td>' + kong + '</td></tr>';
+    }
+    host.innerHTML = '<div class="bz-jiazi-wrap"><table class="bz-table bz-jiazi"><tr><th>#</th><th>干支</th><th>纳音</th><th>旬</th><th>空亡</th></tr>' + rows + '</table></div>';
   }
 
   /* 地支藏干（本气→中气→余气顺序，通行表；与引擎 HideGan 口径一致，供大运/流年地支取十神用） */
@@ -308,7 +331,7 @@ var Bazi = (function () {
         L.push('对应农历：' + data.lunar.getYearInChinese() + '年' + data.lunar.getMonthInChinese() + '月' + data.lunar.getDayInChinese()
           + '（生肖' + data.lunar.getYearShengXiao() + '）');
       } catch (e) {}
-      if (data.tsInfo) L.push('已按真太阳时校正（经度差 ' + (data.tsInfo.off >= 0 ? '+' : '') + data.tsInfo.off + ' 分钟，未含均时差），四柱以校正后时间排定。');
+      if (data.tsInfo) L.push('已按真太阳时校正（经度差 ' + (data.tsInfo.lonOff >= 0 ? '+' : '') + data.tsInfo.lonOff + ' 分钟＋均时差 ' + (data.tsInfo.eot >= 0 ? '+' : '') + data.tsInfo.eot + ' 分钟＝共 ' + (data.tsInfo.off >= 0 ? '+' : '') + data.tsInfo.off + ' 分钟），四柱以校正后时间排定。');
       L.push('晚子时流派：流派' + curSect + (curSect === 1 ? '（23 时换日）' : '（0 时换日）'));
       // 四柱（与 renderResult 同一套引擎取值）
       var pillars = [
@@ -421,11 +444,22 @@ var Bazi = (function () {
     $all('input[name="bz-sect"]').forEach(function (r) { r.checked = (+r.value === curSect); });
   }
 
+  /* 均时差（分钟，NOAA 近似式，精度约 ±1 分钟）：真太阳时＝平太阳时
+   * ＋经度差＋均时差。2026-12-30 v626 起计入（此前只计经度差）；
+   * app.js solarNow() 有同一公式，两处须同改。 */
+  function equationOfTime(y, m, d) {
+    var start = Date.UTC(y, 0, 0);
+    var n = Math.floor((Date.UTC(y, m - 1, d) - start) / 86400000);
+    var b = 2 * Math.PI / 365 * (n - 81);
+    return 9.87 * Math.sin(2 * b) - 7.53 * Math.cos(b) - 1.5 * Math.sin(b);
+  }
   function trueSolar(y, m, d, h, mi, lon) {
     var dt = new Date(y, m - 1, d, h, mi);
-    var off = Math.round((lon - 120) * 4);
+    var lonOff = Math.round((lon - 120) * 4);
+    var eot = Math.round(equationOfTime(y, m, d));
+    var off = lonOff + eot;
     dt = new Date(dt.getTime() + off * 60000);
-    return { y: dt.getFullYear(), m: dt.getMonth() + 1, d: dt.getDate(), h: dt.getHours(), mi: dt.getMinutes(), off: off };
+    return { y: dt.getFullYear(), m: dt.getMonth() + 1, d: dt.getDate(), h: dt.getHours(), mi: dt.getMinutes(), off: off, lonOff: lonOff, eot: eot };
   }
 
   function buildData(p) {
@@ -567,8 +601,12 @@ var Bazi = (function () {
       + '<button class="mini-btn tiny" id="bz-privacy">' + (privacyOn ? '显示' : '隐藏') + '</button></div>'
       + '<div class="bz-r-sub">' + esc(data.lunar.getYearShengXiao() + '年') + ' · '
       + esc(data.gender === 1 ? '乾造' : '坤造') + ' · ' + dispBirth
-      + (data.tsInfo && !privacyOn ? '（真太阳时' + (data.tsInfo.off >= 0 ? '+' : '') + data.tsInfo.off + '分，未含均时差）' : '')
+      + (data.tsInfo && !privacyOn ? '（真太阳时：经度差' + (data.tsInfo.lonOff >= 0 ? '+' : '') + data.tsInfo.lonOff + '分＋均时差' + (data.tsInfo.eot >= 0 ? '+' : '') + data.tsInfo.eot + '分＝' + (data.tsInfo.off >= 0 ? '+' : '') + data.tsInfo.off + '分）' : '')
       + '</div></div>';
+    /* 方法出处（v626）：分析口径的典籍来源，明示在盘面页首——调候宗
+     * 《穷通宝鉴》、格局宗《子平真诠》、旺衰宗《滴天髓》，与 AI 分析
+     * 注入的知识层同一口径；此处只标方法出处，不作逐条引文。 */
+    html += '<div class="bz-method-note">排盘为程序精算；解读口径：调候《穷通宝鉴》、格局《子平真诠》、旺衰《滴天髓》、总纲《三命通会》。</div>';
 
     // 主表
     html += '<div class="bz-table-wrap"><table class="bz-table">';

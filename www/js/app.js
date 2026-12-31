@@ -1115,19 +1115,26 @@ window.initMyDays = initMyDays;
 
 /* ============ 时间基准（真太阳时 / 当地平太阳时） ============
  * 2026-10-08 用户定：默认真太阳时，"我的→设置"可切换；八字排盘与时值神共用。
- * 真太阳时换算沿用 bazi.js 口径：经度修正 (lon-子午线)*4 分钟（不计均时差）。
+ * 真太阳时换算沿用 bazi.js 口径：经度修正 (lon-子午线)*4 分钟＋均时差
+ * （2026-12-30 v626 起计入，NOAA 近似式；bazi.js 有同一公式，两处须同改）。
  * solarNow() 仅用于时辰判定（时值神、首页时柱）；日期级逻辑（戊日、节气、提醒）仍用 now()。 */
 function baseMeridian() {
   /* 基准经线 = 当下所在时区的中央经线，跟随设备时区（当下类口径，
    * 2026-10-25 解耦：不再读排盘时区 CFG.tz；如 EDT(UTC-4) → -60） */
   return -new Date().getTimezoneOffset() / 4;
 }
+function equationOfTime(d) {
+  var start = Date.UTC(d.getFullYear(), 0, 0);
+  var n = Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - start) / 86400000);
+  var b = 2 * Math.PI / 365 * (n - 81);
+  return 9.87 * Math.sin(2 * b) - 7.53 * Math.cos(b) - 1.5 * Math.sin(b);
+}
 function solarNow() {
   var n = now();
   if ((CFG.timebase || 'true') !== 'true') return n;
   var lon = parseFloat(CFG.lon);
   if (isNaN(lon)) return n; // 未填经度时退回当地平时（设置页有提示）
-  return new Date(n.getTime() + (lon - baseMeridian()) * 4 * 60000);
+  return new Date(n.getTime() + ((lon - baseMeridian()) * 4 + equationOfTime(n)) * 60000);
 }
 function hourZhiIndex(d) {
   var h = d.getHours();

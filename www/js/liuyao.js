@@ -253,6 +253,13 @@ var LiuYao = (function () {
     return '不选';
   }
   var lyTopic = { cat: '', gender: 'm' };
+  /* 起卦入口双模式（2026-12-30 v626，用户定）：direct＝直接起卦（现状，
+   * 一切可选）；guided＝问事起卦（先定所问之事，成卦后多一步「用神确认」，
+   * 确认后才出判读——盘面照常全给，只gate判读卡）。 */
+  var lyEntry = 'direct';
+  try { if (localStorage.getItem('wuri_ly_entry') === 'guided') lyEntry = 'guided'; } catch (e) {}
+  var lyYongOverride = null;   // 问事模式下用户改选的用神（六亲名），null=用事类建议
+  var lyYongConfirmed = false; // 问事模式下用神是否已确认
   function loadTopic() {
     try {
       var t = JSON.parse(localStorage.getItem('wuri_ly_topic') || 'null');
@@ -405,6 +412,10 @@ var LiuYao = (function () {
 
     /* ---- 第 1 步：定用神 ---- */
     var ty = topicYong(topic, gender);
+    /* 问事起卦的用神确认步改选（v626）：用户自选用神优先于事类建议 */
+    if (lyYongOverride) {
+      ty = { mains: [{ qin: lyYongOverride, role: '用神' }], note: '用神由你自选：以' + lyYongOverride + '为用神（不按事类通行取法）。' };
+    }
     var yongIdx = [];
     var yongRole = {};   // 爻位→用神角色名（应期步标注用）
     var fuYong = null;   // 首个不上卦的用神（走伏神者），供第 6 步应期出伏候选
@@ -582,7 +593,7 @@ var LiuYao = (function () {
       h += '<div class="ly-duan-row"><span class="ly-duan-label">' + dgEsc(r.label) + '</span><div class="ly-duan-body">'
         + r.items.map(function (it) { return '<div>' + dgEsc(it) + '</div>'; }).join('') + '</div></div>';
     });
-    h += '<div class="ly-duan-foot">以上为卦象结构判读，供文化研究参考，不作吉凶断语。</div></div>';
+    h += '<div class="ly-duan-foot">以上为卦象结构判读，供文化研究参考，不作吉凶断语。取用神、旺衰、世应、动变之法，宗《增删卜易》《卜筮正宗》通行法；卦爻辞出《周易》通行本。</div></div>';
     return h;
   }
   /* 对外（含回归测试）：给定爻象、日期、事类直接算判读 */
@@ -739,8 +750,36 @@ var LiuYao = (function () {
     } catch (e) {}
   }
 
+  /* 问事起卦·用神确认卡（v626）：按事类给出建议用神，用户可接受或改选
+   * 其他六亲；确认后才渲染判读卡。盘面本身不受此步影响、照常全给。 */
+  var LY_QINS = ['父母', '官鬼', '妻财', '子孙', '兄弟'];
+  function yongConfirmHtml() {
+    var ty = topicYong(lyTopic.cat, lyTopic.gender);
+    var sug = (ty.mains && ty.mains.length) ? ty.mains[0].qin : '';
+    var sugText = (ty.mains && ty.mains.length)
+      ? ty.mains.map(function (mm) { return mm.qin + '（' + mm.role + '）'; }).join('、')
+      : '世爻（以自身为锚）';
+    var opts = LY_QINS.map(function (q) {
+      return '<option value="' + q + '"' + (q === sug ? ' selected' : '') + '>' + q + '</option>';
+    }).join('');
+    return '<div class="ly-duan ly-yong-confirm" id="ly-yong-confirm">'
+      + '<div class="ly-duan-title">用神确认</div>'
+      + '<div class="ly-duan-row"><span class="ly-duan-label">建议</span><div class="ly-duan-body"><div>'
+      + '所问之事「' + dgEsc(topicLabel(lyTopic.cat)) + '」，通行取法以 ' + dgEsc(sugText) + ' 为用神。'
+      + (ty.note ? dgEsc(ty.note) : '') + '</div></div></div>'
+      + '<div class="ly-duan-row"><span class="ly-duan-label">取用</span><div class="ly-duan-body">'
+      + '<select id="ly-yong-sel" class="ly-cat-sel">' + opts + '</select> '
+      + '<button type="button" class="btn small" id="ly-yong-ok">就按此用神判读</button>'
+      + '<div class="hint">可改选其他六亲为用神，判读随即按你的取法重算。</div>'
+      + '</div></div></div>';
+  }
+
   function renderResult(skipSave) {
     if (lines.length < 6) return;
+    if (!skipSave) { /* 新成一卦：问事模式回到用神确认步，直接模式照常直出判读 */
+      lyYongOverride = null;
+      lyYongConfirmed = (lyEntry === 'direct');
+    }
     var key = guaKey(lines);
     var g = GUA[key];
     $('ly-result-card').hidden = false;
@@ -945,11 +984,28 @@ var LiuYao = (function () {
     var hg = GUA[huGua(key)], cg = GUA[cuoGua(key)], zg = GUA[zongGua(key)];
     html += '<div class="ly-hcz">互卦：' + (hg ? hg[0] : '?') + '　错卦：' + (cg ? cg[0] : '?') + '　综卦：' + (zg ? zg[0] : '?') + '</div>';
     // 断卦层：卦象判读卡（结构判读引擎，与 AI 文本同一口径）
-    try {
-      var dgRes = computeDuan(lines, { monthZhi: monthZhi, dayGz: dayGz, dayGan: dayGan, xk: xk, date: lyDate }, lyTopic.cat, lyTopic.gender);
-      html += duanCardHtml(dgRes);
-    } catch (e) {}
+    if (lyEntry === 'guided' && !lyYongConfirmed) {
+      html += yongConfirmHtml();
+    } else {
+      try {
+        var dgRes = computeDuan(lines, { monthZhi: monthZhi, dayGz: dayGz, dayGan: dayGan, xk: xk, date: lyDate }, lyTopic.cat, lyTopic.gender);
+        html += duanCardHtml(dgRes);
+      } catch (e) {}
+    }
     detail.innerHTML = html;
+    /* 用神确认（问事模式）：选定用神后重渲染判读 */
+    var yongOk = $('ly-yong-ok');
+    if (yongOk) yongOk.addEventListener('click', function () {
+      var sel = $('ly-yong-sel');
+      var ty = topicYong(lyTopic.cat, lyTopic.gender);
+      var sug = (ty.mains && ty.mains.length) ? ty.mains[0].qin : '';
+      var chosen = sel ? sel.value : '';
+      lyYongOverride = (chosen && chosen !== sug) ? chosen : null;
+      lyYongConfirmed = true;
+      renderResult(true);
+      var dc = $('ly-duan');
+      if (dc) dc.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    });
     var zwInput = $('ly-zhanwen-input');
     if (zwInput) zwInput.addEventListener('change', function () {
       try { localStorage.setItem('wuri_ly_zhanwen', this.value); } catch (e) {}
@@ -1294,6 +1350,31 @@ var LiuYao = (function () {
         manualPick(coins);
       });
     });
+    /* 起卦入口双模式（v626）：直接起卦 / 问事起卦 */
+    var eD = $('ly-entry-direct'), eG = $('ly-entry-guided');
+    function syncEntryUI() {
+      if (eD) eD.classList.toggle('on', lyEntry === 'direct');
+      if (eG) eG.classList.toggle('on', lyEntry === 'guided');
+      var hint = $('ly-entry-hint');
+      if (hint) hint.textContent = lyEntry === 'guided'
+        ? '问事起卦：先选好所问之事、写下占问，成卦后先确认用神，再出判读。'
+        : '直接起卦：心中默念所问之事即可起卦，事类可不选。';
+      var th = document.querySelector('.ly-topic-hint');
+      if (th) th.textContent = lyEntry === 'guided'
+        ? '问事起卦下，选了事类，成卦后会按该事类给出建议用神，你确认或改选后才出判读。'
+        : '选了事类，排盘后会在卦象下方按该事类取用神做结构判读；不选则只给通用结构。';
+    }
+    function setEntry(mode) {
+      lyEntry = mode;
+      try { localStorage.setItem('wuri_ly_entry', mode); } catch (e) {}
+      lyYongOverride = null;
+      lyYongConfirmed = (mode === 'direct');
+      syncEntryUI();
+      if (lines.length === 6) renderResult(true);
+    }
+    if (eD) eD.addEventListener('click', function () { setEntry('direct'); });
+    if (eG) eG.addEventListener('click', function () { setEntry('guided'); });
+    syncEntryUI();
     var mBack = $('ly-m-back'); if (mBack) mBack.addEventListener('click', manualBack);
     var mClear = $('ly-m-clear'); if (mClear) mClear.addEventListener('click', manualClear);
     var mCast = $('ly-m-cast'); if (mCast) mCast.addEventListener('click', manualCast);
